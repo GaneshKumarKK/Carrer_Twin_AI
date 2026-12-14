@@ -1,0 +1,522 @@
+{
+  "dataset_size": 10,
+  "top_k_for_search": 20,
+  "metrics": {
+    "k_1": {
+      "precision": 0.8,
+      "recall": 0.5
+    },
+    "k_3": {
+      "precision": 0.5,
+      "recall": 0.8167
+    },
+    "k_5": {
+      "precision": 0.36,
+      "recall": 0.95
+    }
+  },
+  "mean_latency_ms": 576.666,
+  "cold_start_latency_ms": 5536.559,
+  "warm_mean_latency_ms": 25.567,
+  "warm_p95_latency_ms": 38.513,
+  "max_latency_ms": 5536.559,
+  "queries": [
+    {
+      "query": "What skills are required for building AI systems?",
+      "relevant_careers": [
+        "AI Engineer",
+        "Machine Learning Engineer"
+      ],
+      "retrieved_careers": [
+        "Generative AI Engineer",
+        "AI Engineer",
+        "Software Engineer",
+        "Data Scientist",
+        "Data Engineer",
+        "Machine Learning Engineer",
+        "Cloud Engineer",
+        "Cybersecurity Engineer"
+      ],
+      "top_results": [
+        {
+          "career_name": "Generative AI Engineer",
+          "career_id": "genai_engineer",
+          "score": 0.582961,
+          "chunk_id": "genai_engineer:8"
+        },
+        {
+          "career_name": "AI Engineer",
+          "career_id": "ai_engineer",
+          "score": 0.514864,
+          "chunk_id": "ai_engineer:1"
+        },
+        {
+          "career_name": "Software Engineer",
+          "career_id": "software_engineer",
+          "score": 0.49153,
+          "chunk_id": "software_engineer:8"
+        },
+        {
+          "career_name": "AI Engineer",
+          "career_id": "ai_engineer",
+          "score": 0.480529,
+          "chunk_id": "ai_engineer:8"
+        },
+        {
+          "career_name": "Data Scientist",
+          "career_id": "data_scientist",
+          "score": 0.477381,
+          "chunk_id": "data_scientist:8"
+        }
+      ],
+      "latency_ms": 5536.559
+    },
+    {
+      "query": "Which careers involve neural networks and PyTorch?",
+      "relevant_careers": [
+        "Machine Learning Engineer",
+        "AI Engineer"
+      ],
+      "retrieved_careers": [
+        "AI Engineer",
+        "Data Scientist",
+        "Generative AI Engineer",
+        "Cloud Engineer",
+        "Machine Learning Engineer",
+        "Software Engineer",
+        "Data Engineer",
+        "Cybersecurity Engineer"
+      ],
+      "top_results": [
+        {
+          "career_name": "AI Engineer",
+          "career_id": "ai_engineer",
+          "score": 0.571302,
+          "chunk_id": "ai_engineer:16"
+        },
+        {
+          "career_name": "Data Scientist",
+          "career_id": "data_scientist",
+          "score": 0.540734,
+          "chunk_id": "data_scientist:16"
+        },
+        {
+          "career_name": "Generative AI Engineer",
+          "career_id": "genai_engineer",
+          "score": 0.539921,
+          "chunk_id": "genai_engineer:16"
+        },
+        {
+          "career_name": "Cloud Engineer",
+          "career_id": "cloud_engineer",
+          "score": 0.512207,
+          "chunk_id": "cloud_engineer:16"
+        },
+        {
+          "career_name": "Machine Learning Engineer",
+          "career_id": "ml_engineer",
+          "score": 0.511541,
+          "chunk_id": "ml_engineer:16"
+        }
+      ],
+      "latency_ms": 58.793
+    },
+    {
+      "query": "I want to work with large language models.",
+      "relevant_careers": [
+        "Generative AI Engineer",
+        "AI Engineer"
+      ],
+      "retrieved_careers": [
+        "Generative AI Engineer",
+        "AI Engineer",
+        "Data Scientist",
+        "Cybersecurity Engineer",
+        "Machine Learning Engineer",
+        "Cloud Engineer"
+      ],
+      "top_results": [
+        {
+          "career_name": "Generative AI Engineer",
+          "career_id": "genai_engineer",
+          "score": 0.548637,
+          "chunk_id": "genai_engineer:2"
+        },
+        {
+          "career_name": "Generative AI Engineer",
+          "career_id": "genai_engineer",
+          "score": 0.525672,
+          "chunk_id": "genai_engineer:8"
+        },
+        {
+          "career_name": "Generative AI Engineer",
+          "career_id": "genai_engineer",
+          "score": 0.404678,
+          "chunk_id": "genai_engineer:12"
+        },
+        {
+          "career_name": "AI Engineer",
+          "career_id": "ai_engineer",
+          "score": 0.337652,
+          "chunk_id": "ai_engineer:12"
+        },
+        {
+          "career_name": "Data Scientist",
+          "career_id": "data_scientist",
+          "score": 0.329576,
+          "chunk_id": "data_scientist:8"
+        }
+      ],
+      "latency_ms": 19.333
+    },
+    {
+      "query": "What should I learn for data analysis and machine learning?",
+      "relevant_careers": [
+        "Data Scientist",
+        "Machine Learning Engineer"
+      ],
+      "retrieved_careers": [
+        "Machine Learning Engineer",
+        "Data Scientist",
+        "Data Engineer",
+        "AI Engineer",
+        "Generative AI Engineer",
+        "Cloud Engineer"
+      ],
+      "top_results": [
+        {
+          "career_name": "Machine Learning Engineer",
+          "career_id": "ml_engineer",
+          "score": 0.463564,
+          "chunk_id": "ml_engineer:0"
+        },
+        {
+          "career_name": "Data Scientist",
+          "career_id": "data_scientist",
+          "score": 0.451363,
+          "chunk_id": "data_scientist:0"
+        },
+        {
+          "career_name": "Machine Learning Engineer",
+          "career_id": "ml_engineer",
+          "score": 0.451033,
+          "chunk_id": "ml_engineer:8"
+        },
+        {
+          "career_name": "Data Engineer",
+          "career_id": "data_engineer",
+          "score": 0.444473,
+          "chunk_id": "data_engineer:8"
+        },
+        {
+          "career_name": "Data Engineer",
+          "career_id": "data_engineer",
+          "score": 0.424152,
+          "chunk_id": "data_engineer:0"
+        }
+      ],
+      "latency_ms": 18.837
+    },
+    {
+      "query": "Which career involves cloud infrastructure?",
+      "relevant_careers": [
+        "Cloud Engineer"
+      ],
+      "retrieved_careers": [
+        "Cloud Engineer",
+        "Data Engineer",
+        "Cybersecurity Engineer",
+        "Software Engineer",
+        "AI Engineer",
+        "Machine Learning Engineer",
+        "Generative AI Engineer",
+        "Data Scientist"
+      ],
+      "top_results": [
+        {
+          "career_name": "Cloud Engineer",
+          "career_id": "cloud_engineer",
+          "score": 0.663747,
+          "chunk_id": "cloud_engineer:17"
+        },
+        {
+          "career_name": "Cloud Engineer",
+          "career_id": "cloud_engineer",
+          "score": 0.623936,
+          "chunk_id": "cloud_engineer:0"
+        },
+        {
+          "career_name": "Data Engineer",
+          "career_id": "data_engineer",
+          "score": 0.622251,
+          "chunk_id": "data_engineer:16"
+        },
+        {
+          "career_name": "Cybersecurity Engineer",
+          "career_id": "cybersecurity_engineer",
+          "score": 0.572437,
+          "chunk_id": "cybersecurity_engineer:16"
+        },
+        {
+          "career_name": "Data Engineer",
+          "career_id": "data_engineer",
+          "score": 0.566089,
+          "chunk_id": "data_engineer:11"
+        }
+      ],
+      "latency_ms": 22.758
+    },
+    {
+      "query": "I want to develop secure systems.",
+      "relevant_careers": [
+        "Cybersecurity Engineer",
+        "Software Engineer"
+      ],
+      "retrieved_careers": [
+        "Cybersecurity Engineer",
+        "Data Engineer",
+        "Cloud Engineer",
+        "Software Engineer",
+        "Generative AI Engineer",
+        "AI Engineer"
+      ],
+      "top_results": [
+        {
+          "career_name": "Cybersecurity Engineer",
+          "career_id": "cybersecurity_engineer",
+          "score": 0.499175,
+          "chunk_id": "cybersecurity_engineer:4"
+        },
+        {
+          "career_name": "Cybersecurity Engineer",
+          "career_id": "cybersecurity_engineer",
+          "score": 0.459229,
+          "chunk_id": "cybersecurity_engineer:0"
+        },
+        {
+          "career_name": "Cybersecurity Engineer",
+          "career_id": "cybersecurity_engineer",
+          "score": 0.450517,
+          "chunk_id": "cybersecurity_engineer:15"
+        },
+        {
+          "career_name": "Cybersecurity Engineer",
+          "career_id": "cybersecurity_engineer",
+          "score": 0.44596,
+          "chunk_id": "cybersecurity_engineer:11"
+        },
+        {
+          "career_name": "Data Engineer",
+          "career_id": "data_engineer",
+          "score": 0.422733,
+          "chunk_id": "data_engineer:11"
+        }
+      ],
+      "latency_ms": 18.332
+    },
+    {
+      "query": "What should I learn to become a backend software developer?",
+      "relevant_careers": [
+        "Software Engineer"
+      ],
+      "retrieved_careers": [
+        "Software Engineer",
+        "Cybersecurity Engineer",
+        "AI Engineer",
+        "Generative AI Engineer",
+        "Data Engineer",
+        "Data Scientist",
+        "Machine Learning Engineer",
+        "Cloud Engineer"
+      ],
+      "top_results": [
+        {
+          "career_name": "Software Engineer",
+          "career_id": "software_engineer",
+          "score": 0.36814,
+          "chunk_id": "software_engineer:10"
+        },
+        {
+          "career_name": "Software Engineer",
+          "career_id": "software_engineer",
+          "score": 0.354692,
+          "chunk_id": "software_engineer:0"
+        },
+        {
+          "career_name": "Cybersecurity Engineer",
+          "career_id": "cybersecurity_engineer",
+          "score": 0.342432,
+          "chunk_id": "cybersecurity_engineer:2"
+        },
+        {
+          "career_name": "Software Engineer",
+          "career_id": "software_engineer",
+          "score": 0.34226,
+          "chunk_id": "software_engineer:2"
+        },
+        {
+          "career_name": "AI Engineer",
+          "career_id": "ai_engineer",
+          "score": 0.326718,
+          "chunk_id": "ai_engineer:13"
+        }
+      ],
+      "latency_ms": 19.77
+    },
+    {
+      "query": "Which career uses SQL and statistics heavily?",
+      "relevant_careers": [
+        "Data Scientist",
+        "Data Engineer"
+      ],
+      "retrieved_careers": [
+        "Data Scientist",
+        "Machine Learning Engineer",
+        "Data Engineer",
+        "Cloud Engineer",
+        "Generative AI Engineer",
+        "AI Engineer",
+        "Software Engineer",
+        "Cybersecurity Engineer"
+      ],
+      "top_results": [
+        {
+          "career_name": "Data Scientist",
+          "career_id": "data_scientist",
+          "score": 0.529011,
+          "chunk_id": "data_scientist:0"
+        },
+        {
+          "career_name": "Machine Learning Engineer",
+          "career_id": "ml_engineer",
+          "score": 0.47124,
+          "chunk_id": "ml_engineer:16"
+        },
+        {
+          "career_name": "Data Engineer",
+          "career_id": "data_engineer",
+          "score": 0.444064,
+          "chunk_id": "data_engineer:16"
+        },
+        {
+          "career_name": "Cloud Engineer",
+          "career_id": "cloud_engineer",
+          "score": 0.43603,
+          "chunk_id": "cloud_engineer:16"
+        },
+        {
+          "career_name": "Data Scientist",
+          "career_id": "data_scientist",
+          "score": 0.424966,
+          "chunk_id": "data_scientist:2"
+        }
+      ],
+      "latency_ms": 17.866
+    },
+    {
+      "query": "What skills are useful for deploying machine learning models?",
+      "relevant_careers": [
+        "Machine Learning Engineer",
+        "Cloud Engineer",
+        "AI Engineer"
+      ],
+      "retrieved_careers": [
+        "Data Engineer",
+        "Machine Learning Engineer",
+        "AI Engineer",
+        "Data Scientist",
+        "Cloud Engineer",
+        "Generative AI Engineer",
+        "Software Engineer",
+        "Cybersecurity Engineer"
+      ],
+      "top_results": [
+        {
+          "career_name": "Data Engineer",
+          "career_id": "data_engineer",
+          "score": 0.566678,
+          "chunk_id": "data_engineer:8"
+        },
+        {
+          "career_name": "Machine Learning Engineer",
+          "career_id": "ml_engineer",
+          "score": 0.564827,
+          "chunk_id": "ml_engineer:17"
+        },
+        {
+          "career_name": "Machine Learning Engineer",
+          "career_id": "ml_engineer",
+          "score": 0.56039,
+          "chunk_id": "ml_engineer:0"
+        },
+        {
+          "career_name": "Machine Learning Engineer",
+          "career_id": "ml_engineer",
+          "score": 0.51273,
+          "chunk_id": "ml_engineer:2"
+        },
+        {
+          "career_name": "Machine Learning Engineer",
+          "career_id": "ml_engineer",
+          "score": 0.510518,
+          "chunk_id": "ml_engineer:8"
+        }
+      ],
+      "latency_ms": 15.903
+    },
+    {
+      "query": "I want to work with generative AI and RAG.",
+      "relevant_careers": [
+        "Generative AI Engineer",
+        "AI Engineer"
+      ],
+      "retrieved_careers": [
+        "Generative AI Engineer",
+        "AI Engineer",
+        "Data Scientist",
+        "Software Engineer",
+        "Machine Learning Engineer",
+        "Cybersecurity Engineer",
+        "Data Engineer"
+      ],
+      "top_results": [
+        {
+          "career_name": "Generative AI Engineer",
+          "career_id": "genai_engineer",
+          "score": 0.588845,
+          "chunk_id": "genai_engineer:0"
+        },
+        {
+          "career_name": "Generative AI Engineer",
+          "career_id": "genai_engineer",
+          "score": 0.534868,
+          "chunk_id": "genai_engineer:8"
+        },
+        {
+          "career_name": "Generative AI Engineer",
+          "career_id": "genai_engineer",
+          "score": 0.513905,
+          "chunk_id": "genai_engineer:17"
+        },
+        {
+          "career_name": "AI Engineer",
+          "career_id": "ai_engineer",
+          "score": 0.476565,
+          "chunk_id": "ai_engineer:16"
+        },
+        {
+          "career_name": "AI Engineer",
+          "career_id": "ai_engineer",
+          "score": 0.449722,
+          "chunk_id": "ai_engineer:8"
+        }
+      ],
+      "latency_ms": 38.513
+    }
+  ],
+  "limitations": [
+    "Small manually labeled dataset; metrics are directional and not a claim of production accuracy.",
+    "The first query includes one-time model loading; warm latency excludes that first query.",
+    "Evaluation ranks unique career names after retrieving evidence chunks."
+  ]
+}

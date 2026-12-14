@@ -1,0 +1,1442 @@
+[
+  {
+    "career_id": "ai_engineer",
+    "career_name": "AI Engineer",
+    "category": "Artificial Intelligence",
+    "document_type": "career_profile",
+    "source": "career_profile",
+    "section": "Overview",
+    "chunk_id": "ai_engineer:0",
+    "text": "# AI Engineer\n\nCategory: Artificial Intelligence\n\nBuilds and productionizes artificial intelligence applications and services, integrating intelligent models into software architectures with rigorous evaluation."
+  },
+  {
+    "career_id": "ai_engineer",
+    "career_name": "AI Engineer",
+    "category": "Artificial Intelligence",
+    "document_type": "career_profile",
+    "source": "career_profile",
+    "section": "Responsibilities",
+    "chunk_id": "ai_engineer:1",
+    "text": "## Responsibilities\n- Design and develop software architectures that integrate AI and machine learning capabilities\n- Construct data preparation, embedding, and retrieval pipelines for intelligent services\n- Evaluate model quality, latency, accuracy, and operational constraints systematically\n- Deploy, containerize, and monitor AI services within modern cloud and on-premise infrastructure"
+  },
+  {
+    "career_id": "ai_engineer",
+    "career_name": "AI Engineer",
+    "category": "Artificial Intelligence",
+    "document_type": "career_profile",
+    "source": "career_profile",
+    "section": "Required skills",
+    "chunk_id": "ai_engineer:2",
+    "text": "## Required skills\n- Python (core)\n- Machine Learning (core)\n- Model Evaluation (core)\n- APIs (common)\n- Git (common)\n- Docker (common)\n- Testing (common)\n- Embeddings (useful)\n- Retrieval-Augmented Generation (useful)"
+  },
+  {
+    "career_id": "ai_engineer",
+    "career_name": "AI Engineer",
+    "category": "Artificial Intelligence",
+    "document_type": "career_profile",
+    "source": "career_profile",
+    "section": "Programming languages",
+    "chunk_id": "ai_engineer:3",
+    "text": "## Programming languages\n- Python\n- SQL\n- TypeScript\n- C++"
+  },
+  {
+    "career_id": "ai_engineer",
+    "career_name": "AI Engineer",
+    "category": "Artificial Intelligence",
+    "document_type": "career_profile",
+    "source": "career_profile",
+    "section": "Frameworks",
+    "chunk_id": "ai_engineer:4",
+    "text": "## Frameworks\n- FastAPI\n- PyTorch\n- scikit-learn\n- Pandas"
+  },
+  {
+    "career_id": "ai_engineer",
+    "career_name": "AI Engineer",
+    "category": "Artificial Intelligence",
+    "document_type": "career_profile",
+    "source": "career_profile",
+    "section": "Databases",
+    "chunk_id": "ai_engineer:5",
+    "text": "## Databases\n- PostgreSQL\n- Redis\n- Vector databases (concept)"
+  },
+  {
+    "career_id": "ai_engineer",
+    "career_name": "AI Engineer",
+    "category": "Artificial Intelligence",
+    "document_type": "career_profile",
+    "source": "career_profile",
+    "section": "Cloud platforms",
+    "chunk_id": "ai_engineer:6",
+    "text": "## Cloud platforms\n- AWS\n- Google Cloud\n- Microsoft Azure"
+  },
+  {
+    "career_id": "ai_engineer",
+    "career_name": "AI Engineer",
+    "category": "Artificial Intelligence",
+    "document_type": "career_profile",
+    "source": "career_profile",
+    "section": "Tools",
+    "chunk_id": "ai_engineer:7",
+    "text": "## Tools\n- Git\n- Docker\n- Kubernetes\n- CI/CD"
+  },
+  {
+    "career_id": "ai_engineer",
+    "career_name": "AI Engineer",
+    "category": "Artificial Intelligence",
+    "document_type": "career_profile",
+    "source": "career_profile",
+    "section": "AI and ML skills",
+    "chunk_id": "ai_engineer:8",
+    "text": "## AI and ML skills\n- Machine Learning\n- Model Evaluation\n- Embeddings\n- Retrieval-Augmented Generation\n- Neural Networks\n- Deep Learning"
+  },
+  {
+    "career_id": "ai_engineer",
+    "career_name": "AI Engineer",
+    "category": "Artificial Intelligence",
+    "document_type": "career_profile",
+    "source": "career_profile",
+    "section": "Soft skills",
+    "chunk_id": "ai_engineer:9",
+    "text": "## Soft skills\n- Problem Solving\n- Communication\n- Collaboration"
+  },
+  {
+    "career_id": "ai_engineer",
+    "career_name": "AI Engineer",
+    "category": "Artificial Intelligence",
+    "document_type": "career_profile",
+    "source": "career_profile",
+    "section": "Education",
+    "chunk_id": "ai_engineer:10",
+    "text": "## Education\n- A computer science, data science, software engineering, or mathematical foundation is typical\n- Practical demonstrations should show end-to-end model integration and systematic evaluation"
+  },
+  {
+    "career_id": "ai_engineer",
+    "career_name": "AI Engineer",
+    "category": "Artificial Intelligence",
+    "document_type": "career_profile",
+    "source": "career_profile",
+    "section": "Certifications",
+    "chunk_id": "ai_engineer:11",
+    "text": "## Certifications\n- Cloud provider machine learning or AI engineering certifications\n- Professional credentials in deep learning, data engineering, or software development"
+  },
+  {
+    "career_id": "ai_engineer",
+    "career_name": "AI Engineer",
+    "category": "Artificial Intelligence",
+    "document_type": "career_profile",
+    "source": "career_profile",
+    "section": "Typical projects",
+    "chunk_id": "ai_engineer:12",
+    "text": "## Typical projects\n- Intelligent document search and retrieval system\n- Production machine learning inference service with containerized deployment\n- Automated model evaluation and drift benchmarking harness\n- Retrieval-augmented knowledge assistant with strict evaluation criteria"
+  },
+  {
+    "career_id": "ai_engineer",
+    "career_name": "AI Engineer",
+    "category": "Artificial Intelligence",
+    "document_type": "career_profile",
+    "source": "career_profile",
+    "section": "Beginner learning path",
+    "chunk_id": "ai_engineer:13",
+    "text": "## Beginner learning path\n- Python\n- Git\n- APIs\n- Programming fundamentals\n- Testing"
+  },
+  {
+    "career_id": "ai_engineer",
+    "career_name": "AI Engineer",
+    "category": "Artificial Intelligence",
+    "document_type": "career_profile",
+    "source": "career_profile",
+    "section": "Intermediate learning path",
+    "chunk_id": "ai_engineer:14",
+    "text": "## Intermediate learning path\n- Machine Learning\n- Model Evaluation\n- Docker\n- SQL\n- Pandas"
+  },
+  {
+    "career_id": "ai_engineer",
+    "career_name": "AI Engineer",
+    "category": "Artificial Intelligence",
+    "document_type": "career_profile",
+    "source": "career_profile",
+    "section": "Advanced learning path",
+    "chunk_id": "ai_engineer:15",
+    "text": "## Advanced learning path\n- Embeddings\n- Retrieval-Augmented Generation\n- Deep Learning\n- Production deployment\n- Model monitoring"
+  },
+  {
+    "career_id": "ai_engineer",
+    "career_name": "AI Engineer",
+    "category": "Artificial Intelligence",
+    "document_type": "career_profile",
+    "source": "career_profile",
+    "section": "Related careers",
+    "chunk_id": "ai_engineer:16",
+    "text": "## Related careers\n- Machine Learning Engineer\n- Generative AI Engineer\n- Data Scientist\n- Software Engineer"
+  },
+  {
+    "career_id": "ai_engineer",
+    "career_name": "AI Engineer",
+    "category": "Artificial Intelligence",
+    "document_type": "career_profile",
+    "source": "career_profile",
+    "section": "Industry context",
+    "chunk_id": "ai_engineer:17",
+    "text": "## Industry context\nAI Engineers combine modern software engineering discipline with applied artificial intelligence, focusing on reliability, reproducibility, and real-world system integration."
+  },
+  {
+    "career_id": "cloud_engineer",
+    "career_name": "Cloud Engineer",
+    "category": "Cloud and Platform Engineering",
+    "document_type": "career_profile",
+    "source": "career_profile",
+    "section": "Overview",
+    "chunk_id": "cloud_engineer:0",
+    "text": "# Cloud Engineer\n\nCategory: Cloud and Platform Engineering\n\nDesigns and operates secure, observable, and scalable infrastructure and platform services in cloud environments."
+  },
+  {
+    "career_id": "cloud_engineer",
+    "career_name": "Cloud Engineer",
+    "category": "Cloud and Platform Engineering",
+    "document_type": "career_profile",
+    "source": "career_profile",
+    "section": "Responsibilities",
+    "chunk_id": "cloud_engineer:1",
+    "text": "## Responsibilities\n- Translate workload needs into infrastructure and platform designs\n- Automate provisioning, deployment, and configuration\n- Manage reliability, security, observability, and cost tradeoffs\n- Improve developer workflows and incident response"
+  },
+  {
+    "career_id": "cloud_engineer",
+    "career_name": "Cloud Engineer",
+    "category": "Cloud and Platform Engineering",
+    "document_type": "career_profile",
+    "source": "career_profile",
+    "section": "Required skills",
+    "chunk_id": "cloud_engineer:2",
+    "text": "## Required skills\n- Cloud platforms (core)\n- Linux (core)\n- Docker (core)\n- Kubernetes (common)\n- Terraform (common)\n- CI/CD (common)\n- Network Security (useful)"
+  },
+  {
+    "career_id": "cloud_engineer",
+    "career_name": "Cloud Engineer",
+    "category": "Cloud and Platform Engineering",
+    "document_type": "career_profile",
+    "source": "career_profile",
+    "section": "Programming languages",
+    "chunk_id": "cloud_engineer:3",
+    "text": "## Programming languages\n- Python\n- Bash or shell scripting\n- Go (useful)"
+  },
+  {
+    "career_id": "cloud_engineer",
+    "career_name": "Cloud Engineer",
+    "category": "Cloud and Platform Engineering",
+    "document_type": "career_profile",
+    "source": "career_profile",
+    "section": "Frameworks",
+    "chunk_id": "cloud_engineer:4",
+    "text": "## Frameworks\n- Infrastructure as code\n- Container orchestration\n- Observability principles"
+  },
+  {
+    "career_id": "cloud_engineer",
+    "career_name": "Cloud Engineer",
+    "category": "Cloud and Platform Engineering",
+    "document_type": "career_profile",
+    "source": "career_profile",
+    "section": "Databases",
+    "chunk_id": "cloud_engineer:5",
+    "text": "## Databases\n- PostgreSQL\n- MySQL\n- Redis"
+  },
+  {
+    "career_id": "cloud_engineer",
+    "career_name": "Cloud Engineer",
+    "category": "Cloud and Platform Engineering",
+    "document_type": "career_profile",
+    "source": "career_profile",
+    "section": "Cloud platforms",
+    "chunk_id": "cloud_engineer:6",
+    "text": "## Cloud platforms\n- AWS\n- Microsoft Azure\n- Google Cloud"
+  },
+  {
+    "career_id": "cloud_engineer",
+    "career_name": "Cloud Engineer",
+    "category": "Cloud and Platform Engineering",
+    "document_type": "career_profile",
+    "source": "career_profile",
+    "section": "Tools",
+    "chunk_id": "cloud_engineer:7",
+    "text": "## Tools\n- Linux\n- Git\n- Docker\n- Kubernetes\n- Terraform\n- CI/CD"
+  },
+  {
+    "career_id": "cloud_engineer",
+    "career_name": "Cloud Engineer",
+    "category": "Cloud and Platform Engineering",
+    "document_type": "career_profile",
+    "source": "career_profile",
+    "section": "AI and ML skills",
+    "chunk_id": "cloud_engineer:8",
+    "text": "## AI and ML skills\n- Machine learning platform literacy (useful)\n- Model serving concepts (useful)"
+  },
+  {
+    "career_id": "cloud_engineer",
+    "career_name": "Cloud Engineer",
+    "category": "Cloud and Platform Engineering",
+    "document_type": "career_profile",
+    "source": "career_profile",
+    "section": "Soft skills",
+    "chunk_id": "cloud_engineer:9",
+    "text": "## Soft skills\n- Problem Solving\n- Communication\n- Collaboration"
+  },
+  {
+    "career_id": "cloud_engineer",
+    "career_name": "Cloud Engineer",
+    "category": "Cloud and Platform Engineering",
+    "document_type": "career_profile",
+    "source": "career_profile",
+    "section": "Education",
+    "chunk_id": "cloud_engineer:10",
+    "text": "## Education\n- Computer science, systems, networking, or equivalent infrastructure practice is useful\n- Projects should demonstrate automation, documentation, and safe failure handling"
+  },
+  {
+    "career_id": "cloud_engineer",
+    "career_name": "Cloud Engineer",
+    "category": "Cloud and Platform Engineering",
+    "document_type": "career_profile",
+    "source": "career_profile",
+    "section": "Certifications",
+    "chunk_id": "cloud_engineer:11",
+    "text": "## Certifications\n- Cloud fundamentals\n- Cloud architecture or operations certificates\n- Kubernetes or infrastructure certificates"
+  },
+  {
+    "career_id": "cloud_engineer",
+    "career_name": "Cloud Engineer",
+    "category": "Cloud and Platform Engineering",
+    "document_type": "career_profile",
+    "source": "career_profile",
+    "section": "Typical projects",
+    "chunk_id": "cloud_engineer:12",
+    "text": "## Typical projects\n- Containerized service deployment\n- Infrastructure-as-code environment\n- Observability and alerting stack\n- Secure multi-service platform"
+  },
+  {
+    "career_id": "cloud_engineer",
+    "career_name": "Cloud Engineer",
+    "category": "Cloud and Platform Engineering",
+    "document_type": "career_profile",
+    "source": "career_profile",
+    "section": "Beginner learning path",
+    "chunk_id": "cloud_engineer:13",
+    "text": "## Beginner learning path\n- Linux\n- Networking fundamentals\n- Git\n- Cloud fundamentals\n- Docker"
+  },
+  {
+    "career_id": "cloud_engineer",
+    "career_name": "Cloud Engineer",
+    "category": "Cloud and Platform Engineering",
+    "document_type": "career_profile",
+    "source": "career_profile",
+    "section": "Intermediate learning path",
+    "chunk_id": "cloud_engineer:14",
+    "text": "## Intermediate learning path\n- Terraform\n- CI/CD\n- Kubernetes\n- Cloud storage\n- Observability"
+  },
+  {
+    "career_id": "cloud_engineer",
+    "career_name": "Cloud Engineer",
+    "category": "Cloud and Platform Engineering",
+    "document_type": "career_profile",
+    "source": "career_profile",
+    "section": "Advanced learning path",
+    "chunk_id": "cloud_engineer:15",
+    "text": "## Advanced learning path\n- Platform engineering\n- Reliability engineering\n- Multi-account or multi-project governance\n- Cost-aware architecture\n- Incident response"
+  },
+  {
+    "career_id": "cloud_engineer",
+    "career_name": "Cloud Engineer",
+    "category": "Cloud and Platform Engineering",
+    "document_type": "career_profile",
+    "source": "career_profile",
+    "section": "Related careers",
+    "chunk_id": "cloud_engineer:16",
+    "text": "## Related careers\n- Software Engineer\n- Data Engineer\n- Cybersecurity Engineer\n- Machine Learning Engineer"
+  },
+  {
+    "career_id": "cloud_engineer",
+    "career_name": "Cloud Engineer",
+    "category": "Cloud and Platform Engineering",
+    "document_type": "career_profile",
+    "source": "career_profile",
+    "section": "Industry context",
+    "chunk_id": "cloud_engineer:17",
+    "text": "## Industry context\nCloud Engineers work across infrastructure, developer experience, reliability, and security. Cloud vendor services are examples; portable concepts matter across platforms."
+  },
+  {
+    "career_id": "cybersecurity_engineer",
+    "career_name": "Cybersecurity Engineer",
+    "category": "Cybersecurity",
+    "document_type": "career_profile",
+    "source": "career_profile",
+    "section": "Overview",
+    "chunk_id": "cybersecurity_engineer:0",
+    "text": "# Cybersecurity Engineer\n\nCategory: Cybersecurity\n\nDesigns controls and engineering practices that reduce security risk across systems, networks, identities, and software."
+  },
+  {
+    "career_id": "cybersecurity_engineer",
+    "career_name": "Cybersecurity Engineer",
+    "category": "Cybersecurity",
+    "document_type": "career_profile",
+    "source": "career_profile",
+    "section": "Responsibilities",
+    "chunk_id": "cybersecurity_engineer:1",
+    "text": "## Responsibilities\n- Assess threats and security requirements\n- Implement preventive, detective, and responsive controls\n- Secure identities, networks, applications, and cloud resources\n- Investigate findings and communicate risk with evidence"
+  },
+  {
+    "career_id": "cybersecurity_engineer",
+    "career_name": "Cybersecurity Engineer",
+    "category": "Cybersecurity",
+    "document_type": "career_profile",
+    "source": "career_profile",
+    "section": "Required skills",
+    "chunk_id": "cybersecurity_engineer:2",
+    "text": "## Required skills\n- Network Security (core)\n- Threat Modeling (core)\n- Identity and Access Management (common)\n- Linux (common)\n- Python (useful)\n- Cloud platforms (common)\n- Testing (useful)"
+  },
+  {
+    "career_id": "cybersecurity_engineer",
+    "career_name": "Cybersecurity Engineer",
+    "category": "Cybersecurity",
+    "document_type": "career_profile",
+    "source": "career_profile",
+    "section": "Programming languages",
+    "chunk_id": "cybersecurity_engineer:3",
+    "text": "## Programming languages\n- Python\n- Bash or shell scripting\n- JavaScript (useful)"
+  },
+  {
+    "career_id": "cybersecurity_engineer",
+    "career_name": "Cybersecurity Engineer",
+    "category": "Cybersecurity",
+    "document_type": "career_profile",
+    "source": "career_profile",
+    "section": "Frameworks",
+    "chunk_id": "cybersecurity_engineer:4",
+    "text": "## Frameworks\n- Web security principles\n- Secure software development lifecycle"
+  },
+  {
+    "career_id": "cybersecurity_engineer",
+    "career_name": "Cybersecurity Engineer",
+    "category": "Cybersecurity",
+    "document_type": "career_profile",
+    "source": "career_profile",
+    "section": "Databases",
+    "chunk_id": "cybersecurity_engineer:5",
+    "text": "## Databases\n- PostgreSQL\n- MySQL\n- Log stores (concept)"
+  },
+  {
+    "career_id": "cybersecurity_engineer",
+    "career_name": "Cybersecurity Engineer",
+    "category": "Cybersecurity",
+    "document_type": "career_profile",
+    "source": "career_profile",
+    "section": "Cloud platforms",
+    "chunk_id": "cybersecurity_engineer:6",
+    "text": "## Cloud platforms\n- AWS\n- Microsoft Azure\n- Google Cloud"
+  },
+  {
+    "career_id": "cybersecurity_engineer",
+    "career_name": "Cybersecurity Engineer",
+    "category": "Cybersecurity",
+    "document_type": "career_profile",
+    "source": "career_profile",
+    "section": "Tools",
+    "chunk_id": "cybersecurity_engineer:7",
+    "text": "## Tools\n- Linux\n- Git\n- Docker\n- Kubernetes\n- CI/CD\n- Security testing tools (concept)"
+  },
+  {
+    "career_id": "cybersecurity_engineer",
+    "career_name": "Cybersecurity Engineer",
+    "category": "Cybersecurity",
+    "document_type": "career_profile",
+    "source": "career_profile",
+    "section": "AI and ML skills",
+    "chunk_id": "cybersecurity_engineer:8",
+    "text": "## AI and ML skills\n- Anomaly detection (useful)\n- Adversarial machine learning literacy (useful)"
+  },
+  {
+    "career_id": "cybersecurity_engineer",
+    "career_name": "Cybersecurity Engineer",
+    "category": "Cybersecurity",
+    "document_type": "career_profile",
+    "source": "career_profile",
+    "section": "Soft skills",
+    "chunk_id": "cybersecurity_engineer:9",
+    "text": "## Soft skills\n- Communication\n- Problem Solving\n- Collaboration"
+  },
+  {
+    "career_id": "cybersecurity_engineer",
+    "career_name": "Cybersecurity Engineer",
+    "category": "Cybersecurity",
+    "document_type": "career_profile",
+    "source": "career_profile",
+    "section": "Education",
+    "chunk_id": "cybersecurity_engineer:10",
+    "text": "## Education\n- Cybersecurity, computer science, networking, or equivalent hands-on practice is useful\n- Lab work should be ethical, isolated, and documented"
+  },
+  {
+    "career_id": "cybersecurity_engineer",
+    "career_name": "Cybersecurity Engineer",
+    "category": "Cybersecurity",
+    "document_type": "career_profile",
+    "source": "career_profile",
+    "section": "Certifications",
+    "chunk_id": "cybersecurity_engineer:11",
+    "text": "## Certifications\n- Security fundamentals\n- Cloud security certificates\n- Vendor-neutral security certifications can complement practical labs"
+  },
+  {
+    "career_id": "cybersecurity_engineer",
+    "career_name": "Cybersecurity Engineer",
+    "category": "Cybersecurity",
+    "document_type": "career_profile",
+    "source": "career_profile",
+    "section": "Typical projects",
+    "chunk_id": "cybersecurity_engineer:12",
+    "text": "## Typical projects\n- Threat model for a web service\n- Identity and access policy review\n- Secure CI/CD pipeline\n- Detection rule and incident playbook"
+  },
+  {
+    "career_id": "cybersecurity_engineer",
+    "career_name": "Cybersecurity Engineer",
+    "category": "Cybersecurity",
+    "document_type": "career_profile",
+    "source": "career_profile",
+    "section": "Beginner learning path",
+    "chunk_id": "cybersecurity_engineer:13",
+    "text": "## Beginner learning path\n- Linux\n- Networking fundamentals\n- Python\n- Git\n- Security principles"
+  },
+  {
+    "career_id": "cybersecurity_engineer",
+    "career_name": "Cybersecurity Engineer",
+    "category": "Cybersecurity",
+    "document_type": "career_profile",
+    "source": "career_profile",
+    "section": "Intermediate learning path",
+    "chunk_id": "cybersecurity_engineer:14",
+    "text": "## Intermediate learning path\n- Threat Modeling\n- Network Security\n- Identity and Access Management\n- Web security\n- Cloud security"
+  },
+  {
+    "career_id": "cybersecurity_engineer",
+    "career_name": "Cybersecurity Engineer",
+    "category": "Cybersecurity",
+    "document_type": "career_profile",
+    "source": "career_profile",
+    "section": "Advanced learning path",
+    "chunk_id": "cybersecurity_engineer:15",
+    "text": "## Advanced learning path\n- Security architecture\n- Incident response engineering\n- Detection engineering\n- Zero trust design\n- Governance and risk"
+  },
+  {
+    "career_id": "cybersecurity_engineer",
+    "career_name": "Cybersecurity Engineer",
+    "category": "Cybersecurity",
+    "document_type": "career_profile",
+    "source": "career_profile",
+    "section": "Related careers",
+    "chunk_id": "cybersecurity_engineer:16",
+    "text": "## Related careers\n- Software Engineer\n- Cloud Engineer\n- AI Engineer\n- Data Engineer"
+  },
+  {
+    "career_id": "cybersecurity_engineer",
+    "career_name": "Cybersecurity Engineer",
+    "category": "Cybersecurity",
+    "document_type": "career_profile",
+    "source": "career_profile",
+    "section": "Industry context",
+    "chunk_id": "cybersecurity_engineer:17",
+    "text": "## Industry context\nCybersecurity engineering is risk-driven and collaborative. Responsibilities differ between application, cloud, detection, governance, and incident response teams."
+  },
+  {
+    "career_id": "data_engineer",
+    "career_name": "Data Engineer",
+    "category": "Data Engineering",
+    "document_type": "career_profile",
+    "source": "career_profile",
+    "section": "Overview",
+    "chunk_id": "data_engineer:0",
+    "text": "# Data Engineer\n\nCategory: Data Engineering\n\nDesigns and operates data systems that make reliable, discoverable information available for analysis and products."
+  },
+  {
+    "career_id": "data_engineer",
+    "career_name": "Data Engineer",
+    "category": "Data Engineering",
+    "document_type": "career_profile",
+    "source": "career_profile",
+    "section": "Responsibilities",
+    "chunk_id": "data_engineer:1",
+    "text": "## Responsibilities\n- Build ingestion and transformation pipelines\n- Model data for reliable downstream use\n- Manage data quality, lineage, and access\n- Operate batch or streaming workflows and resolve failures"
+  },
+  {
+    "career_id": "data_engineer",
+    "career_name": "Data Engineer",
+    "category": "Data Engineering",
+    "document_type": "career_profile",
+    "source": "career_profile",
+    "section": "Required skills",
+    "chunk_id": "data_engineer:2",
+    "text": "## Required skills\n- SQL (core)\n- Python (core)\n- ETL (core)\n- Data Warehousing (common)\n- PostgreSQL (common)\n- Docker (useful)\n- Cloud platforms (common)"
+  },
+  {
+    "career_id": "data_engineer",
+    "career_name": "Data Engineer",
+    "category": "Data Engineering",
+    "document_type": "career_profile",
+    "source": "career_profile",
+    "section": "Programming languages",
+    "chunk_id": "data_engineer:3",
+    "text": "## Programming languages\n- Python\n- SQL\n- Java\n- Go (useful)"
+  },
+  {
+    "career_id": "data_engineer",
+    "career_name": "Data Engineer",
+    "category": "Data Engineering",
+    "document_type": "career_profile",
+    "source": "career_profile",
+    "section": "Frameworks",
+    "chunk_id": "data_engineer:4",
+    "text": "## Frameworks\n- Pandas\n- Apache Spark (concept)\n- FastAPI (useful)"
+  },
+  {
+    "career_id": "data_engineer",
+    "career_name": "Data Engineer",
+    "category": "Data Engineering",
+    "document_type": "career_profile",
+    "source": "career_profile",
+    "section": "Databases",
+    "chunk_id": "data_engineer:5",
+    "text": "## Databases\n- PostgreSQL\n- MySQL\n- MongoDB\n- Redis"
+  },
+  {
+    "career_id": "data_engineer",
+    "career_name": "Data Engineer",
+    "category": "Data Engineering",
+    "document_type": "career_profile",
+    "source": "career_profile",
+    "section": "Cloud platforms",
+    "chunk_id": "data_engineer:6",
+    "text": "## Cloud platforms\n- AWS\n- Microsoft Azure\n- Google Cloud"
+  },
+  {
+    "career_id": "data_engineer",
+    "career_name": "Data Engineer",
+    "category": "Data Engineering",
+    "document_type": "career_profile",
+    "source": "career_profile",
+    "section": "Tools",
+    "chunk_id": "data_engineer:7",
+    "text": "## Tools\n- Git\n- Docker\n- Kubernetes\n- Terraform\n- CI/CD"
+  },
+  {
+    "career_id": "data_engineer",
+    "career_name": "Data Engineer",
+    "category": "Data Engineering",
+    "document_type": "career_profile",
+    "source": "career_profile",
+    "section": "AI and ML skills",
+    "chunk_id": "data_engineer:8",
+    "text": "## AI and ML skills\n- Feature Engineering (useful)\n- Model data preparation (useful)\n- Data quality for machine learning"
+  },
+  {
+    "career_id": "data_engineer",
+    "career_name": "Data Engineer",
+    "category": "Data Engineering",
+    "document_type": "career_profile",
+    "source": "career_profile",
+    "section": "Soft skills",
+    "chunk_id": "data_engineer:9",
+    "text": "## Soft skills\n- Problem Solving\n- Communication\n- Collaboration"
+  },
+  {
+    "career_id": "data_engineer",
+    "career_name": "Data Engineer",
+    "category": "Data Engineering",
+    "document_type": "career_profile",
+    "source": "career_profile",
+    "section": "Education",
+    "chunk_id": "data_engineer:10",
+    "text": "## Education\n- Computer science, information systems, engineering, or a related foundation is useful\n- Hands-on pipeline projects should demonstrate reliability and documentation"
+  },
+  {
+    "career_id": "data_engineer",
+    "career_name": "Data Engineer",
+    "category": "Data Engineering",
+    "document_type": "career_profile",
+    "source": "career_profile",
+    "section": "Certifications",
+    "chunk_id": "data_engineer:11",
+    "text": "## Certifications\n- Cloud data engineering certificates\n- Database or distributed systems coursework"
+  },
+  {
+    "career_id": "data_engineer",
+    "career_name": "Data Engineer",
+    "category": "Data Engineering",
+    "document_type": "career_profile",
+    "source": "career_profile",
+    "section": "Typical projects",
+    "chunk_id": "data_engineer:12",
+    "text": "## Typical projects\n- Batch ingestion pipeline\n- Data warehouse model\n- Data quality monitoring service\n- Streaming event processing prototype"
+  },
+  {
+    "career_id": "data_engineer",
+    "career_name": "Data Engineer",
+    "category": "Data Engineering",
+    "document_type": "career_profile",
+    "source": "career_profile",
+    "section": "Beginner learning path",
+    "chunk_id": "data_engineer:13",
+    "text": "## Beginner learning path\n- SQL\n- Python\n- Git\n- Relational modeling\n- ETL"
+  },
+  {
+    "career_id": "data_engineer",
+    "career_name": "Data Engineer",
+    "category": "Data Engineering",
+    "document_type": "career_profile",
+    "source": "career_profile",
+    "section": "Intermediate learning path",
+    "chunk_id": "data_engineer:14",
+    "text": "## Intermediate learning path\n- Data Warehousing\n- Pipeline orchestration\n- PostgreSQL\n- Docker\n- Data quality\n- Cloud storage"
+  },
+  {
+    "career_id": "data_engineer",
+    "career_name": "Data Engineer",
+    "category": "Data Engineering",
+    "document_type": "career_profile",
+    "source": "career_profile",
+    "section": "Advanced learning path",
+    "chunk_id": "data_engineer:15",
+    "text": "## Advanced learning path\n- Distributed processing\n- Streaming systems\n- Data governance\n- Platform reliability\n- Cost-aware architecture"
+  },
+  {
+    "career_id": "data_engineer",
+    "career_name": "Data Engineer",
+    "category": "Data Engineering",
+    "document_type": "career_profile",
+    "source": "career_profile",
+    "section": "Related careers",
+    "chunk_id": "data_engineer:16",
+    "text": "## Related careers\n- Data Scientist\n- Machine Learning Engineer\n- Cloud Engineer\n- Software Engineer"
+  },
+  {
+    "career_id": "data_engineer",
+    "career_name": "Data Engineer",
+    "category": "Data Engineering",
+    "document_type": "career_profile",
+    "source": "career_profile",
+    "section": "Industry context",
+    "chunk_id": "data_engineer:17",
+    "text": "## Industry context\nData Engineers support many consumers, including analysts, scientists, and product systems. The durable focus is dependable data movement and semantics rather than one specific vendor stack."
+  },
+  {
+    "career_id": "data_scientist",
+    "career_name": "Data Scientist",
+    "category": "Data and Analytics",
+    "document_type": "career_profile",
+    "source": "career_profile",
+    "section": "Overview",
+    "chunk_id": "data_scientist:0",
+    "text": "# Data Scientist\n\nCategory: Data and Analytics\n\nUses statistics, experimentation, and modeling to turn data into evidence for decisions and products."
+  },
+  {
+    "career_id": "data_scientist",
+    "career_name": "Data Scientist",
+    "category": "Data and Analytics",
+    "document_type": "career_profile",
+    "source": "career_profile",
+    "section": "Responsibilities",
+    "chunk_id": "data_scientist:1",
+    "text": "## Responsibilities\n- Frame ambiguous questions as measurable analyses\n- Clean, explore, and visualize data\n- Build and evaluate statistical or machine learning models\n- Communicate uncertainty and recommendations to stakeholders"
+  },
+  {
+    "career_id": "data_scientist",
+    "career_name": "Data Scientist",
+    "category": "Data and Analytics",
+    "document_type": "career_profile",
+    "source": "career_profile",
+    "section": "Required skills",
+    "chunk_id": "data_scientist:2",
+    "text": "## Required skills\n- Python (core)\n- Statistics (core)\n- SQL (core)\n- Data Visualization (common)\n- Machine Learning (common)\n- Model Evaluation (common)\n- Experimentation (useful)"
+  },
+  {
+    "career_id": "data_scientist",
+    "career_name": "Data Scientist",
+    "category": "Data and Analytics",
+    "document_type": "career_profile",
+    "source": "career_profile",
+    "section": "Programming languages",
+    "chunk_id": "data_scientist:3",
+    "text": "## Programming languages\n- Python\n- SQL\n- R (useful alternative)"
+  },
+  {
+    "career_id": "data_scientist",
+    "career_name": "Data Scientist",
+    "category": "Data and Analytics",
+    "document_type": "career_profile",
+    "source": "career_profile",
+    "section": "Frameworks",
+    "chunk_id": "data_scientist:4",
+    "text": "## Frameworks\n- Pandas\n- NumPy\n- scikit-learn\n- TensorFlow (useful)"
+  },
+  {
+    "career_id": "data_scientist",
+    "career_name": "Data Scientist",
+    "category": "Data and Analytics",
+    "document_type": "career_profile",
+    "source": "career_profile",
+    "section": "Databases",
+    "chunk_id": "data_scientist:5",
+    "text": "## Databases\n- PostgreSQL\n- MySQL\n- Data warehouses (concept)"
+  },
+  {
+    "career_id": "data_scientist",
+    "career_name": "Data Scientist",
+    "category": "Data and Analytics",
+    "document_type": "career_profile",
+    "source": "career_profile",
+    "section": "Cloud platforms",
+    "chunk_id": "data_scientist:6",
+    "text": "## Cloud platforms\n- AWS\n- Microsoft Azure\n- Google Cloud"
+  },
+  {
+    "career_id": "data_scientist",
+    "career_name": "Data Scientist",
+    "category": "Data and Analytics",
+    "document_type": "career_profile",
+    "source": "career_profile",
+    "section": "Tools",
+    "chunk_id": "data_scientist:7",
+    "text": "## Tools\n- Jupyter\n- Git\n- Docker\n- BI tools (concept)"
+  },
+  {
+    "career_id": "data_scientist",
+    "career_name": "Data Scientist",
+    "category": "Data and Analytics",
+    "document_type": "career_profile",
+    "source": "career_profile",
+    "section": "AI and ML skills",
+    "chunk_id": "data_scientist:8",
+    "text": "## AI and ML skills\n- Supervised Learning\n- Unsupervised Learning\n- Model Evaluation\n- Feature Engineering\n- Natural Language Processing (useful)"
+  },
+  {
+    "career_id": "data_scientist",
+    "career_name": "Data Scientist",
+    "category": "Data and Analytics",
+    "document_type": "career_profile",
+    "source": "career_profile",
+    "section": "Soft skills",
+    "chunk_id": "data_scientist:9",
+    "text": "## Soft skills\n- Communication\n- Problem Solving\n- Collaboration"
+  },
+  {
+    "career_id": "data_scientist",
+    "career_name": "Data Scientist",
+    "category": "Data and Analytics",
+    "document_type": "career_profile",
+    "source": "career_profile",
+    "section": "Education",
+    "chunk_id": "data_scientist:10",
+    "text": "## Education\n- Statistics, mathematics, computer science, engineering, or a related foundation is useful\n- Clear written analysis and reproducible notebooks are valuable evidence"
+  },
+  {
+    "career_id": "data_scientist",
+    "career_name": "Data Scientist",
+    "category": "Data and Analytics",
+    "document_type": "career_profile",
+    "source": "career_profile",
+    "section": "Certifications",
+    "chunk_id": "data_scientist:11",
+    "text": "## Certifications\n- Statistics or data analytics certificates\n- Cloud data or machine learning certificates"
+  },
+  {
+    "career_id": "data_scientist",
+    "career_name": "Data Scientist",
+    "category": "Data and Analytics",
+    "document_type": "career_profile",
+    "source": "career_profile",
+    "section": "Typical projects",
+    "chunk_id": "data_scientist:12",
+    "text": "## Typical projects\n- Experiment analysis\n- Customer segmentation study\n- Forecasting model\n- Interactive data storytelling dashboard"
+  },
+  {
+    "career_id": "data_scientist",
+    "career_name": "Data Scientist",
+    "category": "Data and Analytics",
+    "document_type": "career_profile",
+    "source": "career_profile",
+    "section": "Beginner learning path",
+    "chunk_id": "data_scientist:13",
+    "text": "## Beginner learning path\n- Python\n- SQL\n- Statistics\n- Pandas\n- Data Visualization"
+  },
+  {
+    "career_id": "data_scientist",
+    "career_name": "Data Scientist",
+    "category": "Data and Analytics",
+    "document_type": "career_profile",
+    "source": "career_profile",
+    "section": "Intermediate learning path",
+    "chunk_id": "data_scientist:14",
+    "text": "## Intermediate learning path\n- Machine Learning\n- scikit-learn\n- Experimentation\n- Model Evaluation\n- Data storytelling"
+  },
+  {
+    "career_id": "data_scientist",
+    "career_name": "Data Scientist",
+    "category": "Data and Analytics",
+    "document_type": "career_profile",
+    "source": "career_profile",
+    "section": "Advanced learning path",
+    "chunk_id": "data_scientist:15",
+    "text": "## Advanced learning path\n- Causal inference\n- Advanced experimentation\n- Production modeling\n- Stakeholder strategy\n- Specialized domain modeling"
+  },
+  {
+    "career_id": "data_scientist",
+    "career_name": "Data Scientist",
+    "category": "Data and Analytics",
+    "document_type": "career_profile",
+    "source": "career_profile",
+    "section": "Related careers",
+    "chunk_id": "data_scientist:16",
+    "text": "## Related careers\n- Machine Learning Engineer\n- Data Engineer\n- AI Engineer\n- Software Engineer"
+  },
+  {
+    "career_id": "data_scientist",
+    "career_name": "Data Scientist",
+    "category": "Data and Analytics",
+    "document_type": "career_profile",
+    "source": "career_profile",
+    "section": "Industry context",
+    "chunk_id": "data_scientist:17",
+    "text": "## Industry context\nData Scientist responsibilities vary from product analytics to applied modeling. The common thread is disciplined reasoning from data and communication of limitations."
+  },
+  {
+    "career_id": "genai_engineer",
+    "career_name": "Generative AI Engineer",
+    "category": "Generative AI",
+    "document_type": "career_profile",
+    "source": "career_profile",
+    "section": "Overview",
+    "chunk_id": "genai_engineer:0",
+    "text": "# Generative AI Engineer\n\nCategory: Generative AI\n\nBuilds applications that use generative models with grounding, evaluation, safety, and production constraints."
+  },
+  {
+    "career_id": "genai_engineer",
+    "career_name": "Generative AI Engineer",
+    "category": "Generative AI",
+    "document_type": "career_profile",
+    "source": "career_profile",
+    "section": "Responsibilities",
+    "chunk_id": "genai_engineer:1",
+    "text": "## Responsibilities\n- Design model-powered application workflows\n- Prepare prompts, context, and retrieval inputs\n- Evaluate factuality, usefulness, latency, and safety\n- Deploy and observe generative systems with clear failure states"
+  },
+  {
+    "career_id": "genai_engineer",
+    "career_name": "Generative AI Engineer",
+    "category": "Generative AI",
+    "document_type": "career_profile",
+    "source": "career_profile",
+    "section": "Required skills",
+    "chunk_id": "genai_engineer:2",
+    "text": "## Required skills\n- Python (core)\n- Transformers (core)\n- Large Language Models (core)\n- Embeddings (common)\n- Retrieval-Augmented Generation (common)\n- APIs (common)\n- LLM Evaluation (useful)\n- Docker (useful)"
+  },
+  {
+    "career_id": "genai_engineer",
+    "career_name": "Generative AI Engineer",
+    "category": "Generative AI",
+    "document_type": "career_profile",
+    "source": "career_profile",
+    "section": "Programming languages",
+    "chunk_id": "genai_engineer:3",
+    "text": "## Programming languages\n- Python\n- JavaScript\n- TypeScript\n- SQL"
+  },
+  {
+    "career_id": "genai_engineer",
+    "career_name": "Generative AI Engineer",
+    "category": "Generative AI",
+    "document_type": "career_profile",
+    "source": "career_profile",
+    "section": "Frameworks",
+    "chunk_id": "genai_engineer:4",
+    "text": "## Frameworks\n- PyTorch\n- FastAPI\n- React"
+  },
+  {
+    "career_id": "genai_engineer",
+    "career_name": "Generative AI Engineer",
+    "category": "Generative AI",
+    "document_type": "career_profile",
+    "source": "career_profile",
+    "section": "Databases",
+    "chunk_id": "genai_engineer:5",
+    "text": "## Databases\n- PostgreSQL\n- Redis\n- Vector databases (concept)"
+  },
+  {
+    "career_id": "genai_engineer",
+    "career_name": "Generative AI Engineer",
+    "category": "Generative AI",
+    "document_type": "career_profile",
+    "source": "career_profile",
+    "section": "Cloud platforms",
+    "chunk_id": "genai_engineer:6",
+    "text": "## Cloud platforms\n- AWS\n- Microsoft Azure\n- Google Cloud"
+  },
+  {
+    "career_id": "genai_engineer",
+    "career_name": "Generative AI Engineer",
+    "category": "Generative AI",
+    "document_type": "career_profile",
+    "source": "career_profile",
+    "section": "Tools",
+    "chunk_id": "genai_engineer:7",
+    "text": "## Tools\n- Git\n- Docker\n- Kubernetes\n- CI/CD"
+  },
+  {
+    "career_id": "genai_engineer",
+    "career_name": "Generative AI Engineer",
+    "category": "Generative AI",
+    "document_type": "career_profile",
+    "source": "career_profile",
+    "section": "AI and ML skills",
+    "chunk_id": "genai_engineer:8",
+    "text": "## AI and ML skills\n- Transformers\n- Large Language Models\n- Embeddings\n- Retrieval-Augmented Generation\n- Prompt design\n- LLM Evaluation\n- Fine-tuning concepts\n- Agentic systems concepts"
+  },
+  {
+    "career_id": "genai_engineer",
+    "career_name": "Generative AI Engineer",
+    "category": "Generative AI",
+    "document_type": "career_profile",
+    "source": "career_profile",
+    "section": "Soft skills",
+    "chunk_id": "genai_engineer:9",
+    "text": "## Soft skills\n- Problem Solving\n- Communication\n- Collaboration"
+  },
+  {
+    "career_id": "genai_engineer",
+    "career_name": "Generative AI Engineer",
+    "category": "Generative AI",
+    "document_type": "career_profile",
+    "source": "career_profile",
+    "section": "Education",
+    "chunk_id": "genai_engineer:10",
+    "text": "## Education\n- A software engineering or computer science foundation is useful\n- Projects should demonstrate grounded outputs, evaluation, and safe handling of uncertainty"
+  },
+  {
+    "career_id": "genai_engineer",
+    "career_name": "Generative AI Engineer",
+    "category": "Generative AI",
+    "document_type": "career_profile",
+    "source": "career_profile",
+    "section": "Certifications",
+    "chunk_id": "genai_engineer:11",
+    "text": "## Certifications\n- Cloud fundamentals\n- Machine learning or generative AI certificates can complement practical work"
+  },
+  {
+    "career_id": "genai_engineer",
+    "career_name": "Generative AI Engineer",
+    "category": "Generative AI",
+    "document_type": "career_profile",
+    "source": "career_profile",
+    "section": "Typical projects",
+    "chunk_id": "genai_engineer:12",
+    "text": "## Typical projects\n- Grounded document question-answering system\n- Structured extraction workflow\n- Evaluation harness for model outputs\n- Multimodal content analysis prototype"
+  },
+  {
+    "career_id": "genai_engineer",
+    "career_name": "Generative AI Engineer",
+    "category": "Generative AI",
+    "document_type": "career_profile",
+    "source": "career_profile",
+    "section": "Beginner learning path",
+    "chunk_id": "genai_engineer:13",
+    "text": "## Beginner learning path\n- Python\n- Basic Machine Learning\n- APIs\n- Git\n- Prompt design"
+  },
+  {
+    "career_id": "genai_engineer",
+    "career_name": "Generative AI Engineer",
+    "category": "Generative AI",
+    "document_type": "career_profile",
+    "source": "career_profile",
+    "section": "Intermediate learning path",
+    "chunk_id": "genai_engineer:14",
+    "text": "## Intermediate learning path\n- Transformers\n- Embeddings\n- Vector databases (concept)\n- Retrieval-Augmented Generation\n- FastAPI\n- Evaluation"
+  },
+  {
+    "career_id": "genai_engineer",
+    "career_name": "Generative AI Engineer",
+    "category": "Generative AI",
+    "document_type": "career_profile",
+    "source": "career_profile",
+    "section": "Advanced learning path",
+    "chunk_id": "genai_engineer:15",
+    "text": "## Advanced learning path\n- LLM Evaluation\n- Fine-tuning\n- Agentic systems\n- Production deployment\n- Safety and observability"
+  },
+  {
+    "career_id": "genai_engineer",
+    "career_name": "Generative AI Engineer",
+    "category": "Generative AI",
+    "document_type": "career_profile",
+    "source": "career_profile",
+    "section": "Related careers",
+    "chunk_id": "genai_engineer:16",
+    "text": "## Related careers\n- AI Engineer\n- Machine Learning Engineer\n- Software Engineer\n- Data Engineer"
+  },
+  {
+    "career_id": "genai_engineer",
+    "career_name": "Generative AI Engineer",
+    "category": "Generative AI",
+    "document_type": "career_profile",
+    "source": "career_profile",
+    "section": "Industry context",
+    "chunk_id": "genai_engineer:17",
+    "text": "## Industry context\nGenerative AI work combines model behavior with application engineering. The models and tools evolve quickly, so evaluation, grounding, and observability are important durable practices."
+  },
+  {
+    "career_id": "ml_engineer",
+    "career_name": "Machine Learning Engineer",
+    "category": "Machine Learning",
+    "document_type": "career_profile",
+    "source": "career_profile",
+    "section": "Overview",
+    "chunk_id": "ml_engineer:0",
+    "text": "# Machine Learning Engineer\n\nCategory: Machine Learning\n\nDesigns and productionizes machine learning systems, from data preparation and training to deployment and monitoring."
+  },
+  {
+    "career_id": "ml_engineer",
+    "career_name": "Machine Learning Engineer",
+    "category": "Machine Learning",
+    "document_type": "career_profile",
+    "source": "career_profile",
+    "section": "Responsibilities",
+    "chunk_id": "ml_engineer:1",
+    "text": "## Responsibilities\n- Prepare reliable datasets and training pipelines\n- Select, train, validate, and tune models\n- Package models behind reproducible services\n- Monitor drift, performance, and operational behavior"
+  },
+  {
+    "career_id": "ml_engineer",
+    "career_name": "Machine Learning Engineer",
+    "category": "Machine Learning",
+    "document_type": "career_profile",
+    "source": "career_profile",
+    "section": "Required skills",
+    "chunk_id": "ml_engineer:2",
+    "text": "## Required skills\n- Python (core)\n- Machine Learning (core)\n- Supervised Learning (core)\n- Model Evaluation (core)\n- SQL (common)\n- Docker (common)\n- CI/CD (common)\n- Deep Learning (useful)"
+  },
+  {
+    "career_id": "ml_engineer",
+    "career_name": "Machine Learning Engineer",
+    "category": "Machine Learning",
+    "document_type": "career_profile",
+    "source": "career_profile",
+    "section": "Programming languages",
+    "chunk_id": "ml_engineer:3",
+    "text": "## Programming languages\n- Python\n- SQL\n- C++"
+  },
+  {
+    "career_id": "ml_engineer",
+    "career_name": "Machine Learning Engineer",
+    "category": "Machine Learning",
+    "document_type": "career_profile",
+    "source": "career_profile",
+    "section": "Frameworks",
+    "chunk_id": "ml_engineer:4",
+    "text": "## Frameworks\n- scikit-learn\n- PyTorch\n- TensorFlow\n- Pandas\n- NumPy"
+  },
+  {
+    "career_id": "ml_engineer",
+    "career_name": "Machine Learning Engineer",
+    "category": "Machine Learning",
+    "document_type": "career_profile",
+    "source": "career_profile",
+    "section": "Databases",
+    "chunk_id": "ml_engineer:5",
+    "text": "## Databases\n- PostgreSQL\n- MySQL\n- Redis"
+  },
+  {
+    "career_id": "ml_engineer",
+    "career_name": "Machine Learning Engineer",
+    "category": "Machine Learning",
+    "document_type": "career_profile",
+    "source": "career_profile",
+    "section": "Cloud platforms",
+    "chunk_id": "ml_engineer:6",
+    "text": "## Cloud platforms\n- AWS\n- Microsoft Azure\n- Google Cloud"
+  },
+  {
+    "career_id": "ml_engineer",
+    "career_name": "Machine Learning Engineer",
+    "category": "Machine Learning",
+    "document_type": "career_profile",
+    "source": "career_profile",
+    "section": "Tools",
+    "chunk_id": "ml_engineer:7",
+    "text": "## Tools\n- Git\n- Docker\n- Kubernetes\n- Terraform\n- CI/CD"
+  },
+  {
+    "career_id": "ml_engineer",
+    "career_name": "Machine Learning Engineer",
+    "category": "Machine Learning",
+    "document_type": "career_profile",
+    "source": "career_profile",
+    "section": "AI and ML skills",
+    "chunk_id": "ml_engineer:8",
+    "text": "## AI and ML skills\n- Supervised Learning\n- Unsupervised Learning\n- Model Evaluation\n- Feature Engineering\n- Deep Learning\n- Neural Networks\n- Model Monitoring"
+  },
+  {
+    "career_id": "ml_engineer",
+    "career_name": "Machine Learning Engineer",
+    "category": "Machine Learning",
+    "document_type": "career_profile",
+    "source": "career_profile",
+    "section": "Soft skills",
+    "chunk_id": "ml_engineer:9",
+    "text": "## Soft skills\n- Problem Solving\n- Communication\n- Collaboration"
+  },
+  {
+    "career_id": "ml_engineer",
+    "career_name": "Machine Learning Engineer",
+    "category": "Machine Learning",
+    "document_type": "career_profile",
+    "source": "career_profile",
+    "section": "Education",
+    "chunk_id": "ml_engineer:10",
+    "text": "## Education\n- A strong foundation in computer science, mathematics, statistics, or engineering is useful\n- Portfolio evidence should show reproducible experiments and deployment"
+  },
+  {
+    "career_id": "ml_engineer",
+    "career_name": "Machine Learning Engineer",
+    "category": "Machine Learning",
+    "document_type": "career_profile",
+    "source": "career_profile",
+    "section": "Certifications",
+    "chunk_id": "ml_engineer:11",
+    "text": "## Certifications\n- Cloud machine learning certificates\n- Machine learning coursework or professional certificates"
+  },
+  {
+    "career_id": "ml_engineer",
+    "career_name": "Machine Learning Engineer",
+    "category": "Machine Learning",
+    "document_type": "career_profile",
+    "source": "career_profile",
+    "section": "Typical projects",
+    "chunk_id": "ml_engineer:12",
+    "text": "## Typical projects\n- End-to-end recommendation model\n- Batch prediction pipeline\n- Real-time classification API\n- Model monitoring dashboard"
+  },
+  {
+    "career_id": "ml_engineer",
+    "career_name": "Machine Learning Engineer",
+    "category": "Machine Learning",
+    "document_type": "career_profile",
+    "source": "career_profile",
+    "section": "Beginner learning path",
+    "chunk_id": "ml_engineer:13",
+    "text": "## Beginner learning path\n- Python\n- SQL\n- Statistics\n- Git\n- Supervised Learning"
+  },
+  {
+    "career_id": "ml_engineer",
+    "career_name": "Machine Learning Engineer",
+    "category": "Machine Learning",
+    "document_type": "career_profile",
+    "source": "career_profile",
+    "section": "Intermediate learning path",
+    "chunk_id": "ml_engineer:14",
+    "text": "## Intermediate learning path\n- scikit-learn\n- Feature Engineering\n- Model Evaluation\n- Pandas\n- Docker\n- Data pipelines"
+  },
+  {
+    "career_id": "ml_engineer",
+    "career_name": "Machine Learning Engineer",
+    "category": "Machine Learning",
+    "document_type": "career_profile",
+    "source": "career_profile",
+    "section": "Advanced learning path",
+    "chunk_id": "ml_engineer:15",
+    "text": "## Advanced learning path\n- Deep Learning\n- Model Monitoring\n- Distributed training\n- Kubernetes\n- Production deployment\n- Model governance"
+  },
+  {
+    "career_id": "ml_engineer",
+    "career_name": "Machine Learning Engineer",
+    "category": "Machine Learning",
+    "document_type": "career_profile",
+    "source": "career_profile",
+    "section": "Related careers",
+    "chunk_id": "ml_engineer:16",
+    "text": "## Related careers\n- AI Engineer\n- Data Scientist\n- Data Engineer\n- Software Engineer"
+  },
+  {
+    "career_id": "ml_engineer",
+    "career_name": "Machine Learning Engineer",
+    "category": "Machine Learning",
+    "document_type": "career_profile",
+    "source": "career_profile",
+    "section": "Industry context",
+    "chunk_id": "ml_engineer:17",
+    "text": "## Industry context\nMachine Learning Engineers emphasize reliable systems around models. Some roles focus on platform and infrastructure, while others work closely with modeling or product teams."
+  },
+  {
+    "career_id": "software_engineer",
+    "career_name": "Software Engineer",
+    "category": "Software Development",
+    "document_type": "career_profile",
+    "source": "career_profile",
+    "section": "Overview",
+    "chunk_id": "software_engineer:0",
+    "text": "# Software Engineer\n\nCategory: Software Development\n\nDesigns, builds, tests, and maintains software systems that solve user or organizational problems."
+  },
+  {
+    "career_id": "software_engineer",
+    "career_name": "Software Engineer",
+    "category": "Software Development",
+    "document_type": "career_profile",
+    "source": "career_profile",
+    "section": "Responsibilities",
+    "chunk_id": "software_engineer:1",
+    "text": "## Responsibilities\n- Understand requirements and design maintainable solutions\n- Implement, test, review, and document code\n- Operate and improve services in production\n- Collaborate across product, design, data, and operations"
+  },
+  {
+    "career_id": "software_engineer",
+    "career_name": "Software Engineer",
+    "category": "Software Development",
+    "document_type": "career_profile",
+    "source": "career_profile",
+    "section": "Required skills",
+    "chunk_id": "software_engineer:2",
+    "text": "## Required skills\n- Programming fundamentals (core)\n- Data structures and algorithms (core)\n- Git (core)\n- Testing (core)\n- APIs (common)\n- SQL (common)\n- Docker (useful)"
+  },
+  {
+    "career_id": "software_engineer",
+    "career_name": "Software Engineer",
+    "category": "Software Development",
+    "document_type": "career_profile",
+    "source": "career_profile",
+    "section": "Programming languages",
+    "chunk_id": "software_engineer:3",
+    "text": "## Programming languages\n- Python\n- JavaScript\n- TypeScript\n- Java\n- C++\n- Go"
+  },
+  {
+    "career_id": "software_engineer",
+    "career_name": "Software Engineer",
+    "category": "Software Development",
+    "document_type": "career_profile",
+    "source": "career_profile",
+    "section": "Frameworks",
+    "chunk_id": "software_engineer:4",
+    "text": "## Frameworks\n- React\n- FastAPI\n- Django\n- Spring Boot"
+  },
+  {
+    "career_id": "software_engineer",
+    "career_name": "Software Engineer",
+    "category": "Software Development",
+    "document_type": "career_profile",
+    "source": "career_profile",
+    "section": "Databases",
+    "chunk_id": "software_engineer:5",
+    "text": "## Databases\n- PostgreSQL\n- MySQL\n- MongoDB\n- Redis"
+  },
+  {
+    "career_id": "software_engineer",
+    "career_name": "Software Engineer",
+    "category": "Software Development",
+    "document_type": "career_profile",
+    "source": "career_profile",
+    "section": "Cloud platforms",
+    "chunk_id": "software_engineer:6",
+    "text": "## Cloud platforms\n- AWS\n- Microsoft Azure\n- Google Cloud"
+  },
+  {
+    "career_id": "software_engineer",
+    "career_name": "Software Engineer",
+    "category": "Software Development",
+    "document_type": "career_profile",
+    "source": "career_profile",
+    "section": "Tools",
+    "chunk_id": "software_engineer:7",
+    "text": "## Tools\n- Git\n- Docker\n- Kubernetes\n- CI/CD\n- Linux"
+  },
+  {
+    "career_id": "software_engineer",
+    "career_name": "Software Engineer",
+    "category": "Software Development",
+    "document_type": "career_profile",
+    "source": "career_profile",
+    "section": "AI and ML skills",
+    "chunk_id": "software_engineer:8",
+    "text": "## AI and ML skills\n- Machine Learning literacy (useful)\n- AI service integration (useful)"
+  },
+  {
+    "career_id": "software_engineer",
+    "career_name": "Software Engineer",
+    "category": "Software Development",
+    "document_type": "career_profile",
+    "source": "career_profile",
+    "section": "Soft skills",
+    "chunk_id": "software_engineer:9",
+    "text": "## Soft skills\n- Problem Solving\n- Communication\n- Collaboration"
+  },
+  {
+    "career_id": "software_engineer",
+    "career_name": "Software Engineer",
+    "category": "Software Development",
+    "document_type": "career_profile",
+    "source": "career_profile",
+    "section": "Education",
+    "chunk_id": "software_engineer:10",
+    "text": "## Education\n- Computer science or equivalent software development practice is useful\n- A portfolio of readable, tested projects can demonstrate capability"
+  },
+  {
+    "career_id": "software_engineer",
+    "career_name": "Software Engineer",
+    "category": "Software Development",
+    "document_type": "career_profile",
+    "source": "career_profile",
+    "section": "Certifications",
+    "chunk_id": "software_engineer:11",
+    "text": "## Certifications\n- Cloud fundamentals\n- Secure coding or platform-specific certificates"
+  },
+  {
+    "career_id": "software_engineer",
+    "career_name": "Software Engineer",
+    "category": "Software Development",
+    "document_type": "career_profile",
+    "source": "career_profile",
+    "section": "Typical projects",
+    "chunk_id": "software_engineer:12",
+    "text": "## Typical projects\n- Full-stack web application\n- Public API service\n- Command-line developer tool\n- Distributed service prototype"
+  },
+  {
+    "career_id": "software_engineer",
+    "career_name": "Software Engineer",
+    "category": "Software Development",
+    "document_type": "career_profile",
+    "source": "career_profile",
+    "section": "Beginner learning path",
+    "chunk_id": "software_engineer:13",
+    "text": "## Beginner learning path\n- Programming fundamentals\n- Git\n- Testing\n- Data structures and algorithms\n- SQL"
+  },
+  {
+    "career_id": "software_engineer",
+    "career_name": "Software Engineer",
+    "category": "Software Development",
+    "document_type": "career_profile",
+    "source": "career_profile",
+    "section": "Intermediate learning path",
+    "chunk_id": "software_engineer:14",
+    "text": "## Intermediate learning path\n- APIs\n- React or backend frameworks\n- Docker\n- System design\n- CI/CD"
+  },
+  {
+    "career_id": "software_engineer",
+    "career_name": "Software Engineer",
+    "category": "Software Development",
+    "document_type": "career_profile",
+    "source": "career_profile",
+    "section": "Advanced learning path",
+    "chunk_id": "software_engineer:15",
+    "text": "## Advanced learning path\n- Distributed systems\n- Reliability engineering\n- Security architecture\n- Technical leadership\n- Performance optimization"
+  },
+  {
+    "career_id": "software_engineer",
+    "career_name": "Software Engineer",
+    "category": "Software Development",
+    "document_type": "career_profile",
+    "source": "career_profile",
+    "section": "Related careers",
+    "chunk_id": "software_engineer:16",
+    "text": "## Related careers\n- AI Engineer\n- Data Engineer\n- Cloud Engineer\n- Cybersecurity Engineer"
+  },
+  {
+    "career_id": "software_engineer",
+    "career_name": "Software Engineer",
+    "category": "Software Development",
+    "document_type": "career_profile",
+    "source": "career_profile",
+    "section": "Industry context",
+    "chunk_id": "software_engineer:17",
+    "text": "## Industry context\nSoftware engineering spans many domains and team shapes. The examples emphasize transferable engineering practices rather than one framework or language."
+  }
+]

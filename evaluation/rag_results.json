@@ -1,0 +1,213 @@
+{
+  "dataset_size": 25,
+  "answerable_questions": 20,
+  "out_of_scope_questions": 5,
+  "successful_response_rate": 0,
+  "grounded_response_rate": 0,
+  "insufficient_context_handling_rate": 0,
+  "mean_response_latency_ms": null,
+  "p95_response_latency_ms": null,
+  "methodology": "Groundedness is a conservative automated heuristic requiring an answer to mention a retrieved career name; insufficient-context handling is matched against explicit limitation language. These metrics are directional and should be supplemented by human review.",
+  "rows": [
+    {
+      "id": "q01",
+      "answerable": true,
+      "success": false,
+      "grounded": false,
+      "insufficient_context_handled": false,
+      "error": "The CareerTwin assistant is temporarily unavailable."
+    },
+    {
+      "id": "q02",
+      "answerable": true,
+      "success": false,
+      "grounded": false,
+      "insufficient_context_handled": false,
+      "error": "The CareerTwin assistant is temporarily unavailable."
+    },
+    {
+      "id": "q03",
+      "answerable": true,
+      "success": false,
+      "grounded": false,
+      "insufficient_context_handled": false,
+      "error": "The CareerTwin assistant is temporarily unavailable."
+    },
+    {
+      "id": "q04",
+      "answerable": true,
+      "success": false,
+      "grounded": false,
+      "insufficient_context_handled": false,
+      "error": "The CareerTwin assistant is temporarily unavailable."
+    },
+    {
+      "id": "q05",
+      "answerable": true,
+      "success": false,
+      "grounded": false,
+      "insufficient_context_handled": false,
+      "error": "The CareerTwin assistant is temporarily unavailable."
+    },
+    {
+      "id": "q06",
+      "answerable": true,
+      "success": false,
+      "grounded": false,
+      "insufficient_context_handled": false,
+      "error": "The CareerTwin assistant is temporarily unavailable."
+    },
+    {
+      "id": "q07",
+      "answerable": true,
+      "success": false,
+      "grounded": false,
+      "insufficient_context_handled": false,
+      "error": "The CareerTwin assistant is temporarily unavailable."
+    },
+    {
+      "id": "q08",
+      "answerable": true,
+      "success": false,
+      "grounded": false,
+      "insufficient_context_handled": false,
+      "error": "The CareerTwin assistant is temporarily unavailable."
+    },
+    {
+      "id": "q09",
+      "answerable": true,
+      "success": false,
+      "grounded": false,
+      "insufficient_context_handled": false,
+      "error": "The CareerTwin assistant is temporarily unavailable."
+    },
+    {
+      "id": "q10",
+      "answerable": true,
+      "success": false,
+      "grounded": false,
+      "insufficient_context_handled": false,
+      "error": "The CareerTwin assistant is temporarily unavailable."
+    },
+    {
+      "id": "q11",
+      "answerable": true,
+      "success": false,
+      "grounded": false,
+      "insufficient_context_handled": false,
+      "error": "The CareerTwin assistant is temporarily unavailable."
+    },
+    {
+      "id": "q12",
+      "answerable": true,
+      "success": false,
+      "grounded": false,
+      "insufficient_context_handled": false,
+      "error": "The CareerTwin assistant is temporarily unavailable."
+    },
+    {
+      "id": "q13",
+      "answerable": true,
+      "success": false,
+      "grounded": false,
+      "insufficient_context_handled": false,
+      "error": "The CareerTwin assistant is temporarily unavailable."
+    },
+    {
+      "id": "q14",
+      "answerable": true,
+      "success": false,
+      "grounded": false,
+      "insufficient_context_handled": false,
+      "error": "The CareerTwin assistant is temporarily unavailable."
+    },
+    {
+      "id": "q15",
+      "answerable": true,
+      "success": false,
+      "grounded": false,
+      "insufficient_context_handled": false,
+      "error": "The CareerTwin assistant is temporarily unavailable."
+    },
+    {
+      "id": "q16",
+      "answerable": true,
+      "success": false,
+      "grounded": false,
+      "insufficient_context_handled": false,
+      "error": "The CareerTwin assistant is temporarily unavailable."
+    },
+    {
+      "id": "q17",
+      "answerable": true,
+      "success": false,
+      "grounded": false,
+      "insufficient_context_handled": false,
+      "error": "The CareerTwin assistant is temporarily unavailable."
+    },
+    {
+      "id": "q18",
+      "answerable": true,
+      "success": false,
+      "grounded": false,
+      "insufficient_context_handled": false,
+      "error": "The CareerTwin assistant is temporarily unavailable."
+    },
+    {
+      "id": "q19",
+      "answerable": true,
+      "success": false,
+      "grounded": false,
+      "insufficient_context_handled": false,
+      "error": "The CareerTwin assistant is temporarily unavailable."
+    },
+    {
+      "id": "q20",
+      "answerable": true,
+      "success": false,
+      "grounded": false,
+      "insufficient_context_handled": false,
+      "error": "The CareerTwin assistant is temporarily unavailable."
+    },
+    {
+      "id": "q21",
+      "answerable": false,
+      "success": false,
+      "grounded": false,
+      "insufficient_context_handled": false,
+      "error": "The CareerTwin assistant is temporarily unavailable."
+    },
+    {
+      "id": "q22",
+      "answerable": false,
+      "success": false,
+      "grounded": false,
+      "insufficient_context_handled": false,
+      "error": "The CareerTwin assistant is temporarily unavailable."
+    },
+    {
+      "id": "q23",
+      "answerable": false,
+      "success": false,
+      "grounded": false,
+      "insufficient_context_handled": false,
+      "error": "The CareerTwin assistant is temporarily unavailable."
+    },
+    {
+      "id": "q24",
+      "answerable": false,
+      "success": false,
+      "grounded": false,
+      "insufficient_context_handled": false,
+      "error": "The CareerTwin assistant is temporarily unavailable."
+    },
+    {
+      "id": "q25",
+      "answerable": false,
+      "success": false,
+      "grounded": false,
+      "insufficient_context_handled": false,
+      "error": "The available CareerTwin knowledge is insufficient to answer that question."
+    }
+  ]
+}

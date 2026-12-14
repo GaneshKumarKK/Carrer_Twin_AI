@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "career_id": "ai_engineer",
+  "career_name": "AI Engineer",
+  "category": "Artificial Intelligence",
+  "short_description": "Builds and productionizes artificial intelligence applications and services, integrating intelligent models into software architectures with rigorous evaluation.",
+  "responsibilities": [
+    "Design and develop software architectures that integrate AI and machine learning capabilities",
+    "Construct data preparation, embedding, and retrieval pipelines for intelligent services",
+    "Evaluate model quality, latency, accuracy, and operational constraints systematically",
+    "Deploy, containerize, and monitor AI services within modern cloud and on-premise infrastructure"
+  ],
+  "required_skills": [
+    {"name": "Python", "importance": "core", "category": "Programming"},
+    {"name": "Machine Learning", "importance": "core", "category": "AI/ML"},
+    {"name": "Model Evaluation", "importance": "core", "category": "AI/ML"},
+    {"name": "APIs", "importance": "common", "category": "Engineering"},
+    {"name": "Git", "importance": "common", "category": "Tools"},
+    {"name": "Docker", "importance": "common", "category": "DevOps"},
+    {"name": "Testing", "importance": "common", "category": "Software Engineering"},
+    {"name": "Embeddings", "importance": "useful", "category": "Generative AI"},
+    {"name": "Retrieval-Augmented Generation", "importance": "useful", "category": "Generative AI"}
+  ],
+  "programming_languages": ["Python", "SQL", "TypeScript", "C++"],
+  "frameworks": ["FastAPI", "PyTorch", "scikit-learn", "Pandas"],
+  "databases": ["PostgreSQL", "Redis", "Vector databases (concept)"],
+  "cloud_platforms": ["AWS", "Google Cloud", "Microsoft Azure"],
+  "tools": ["Git", "Docker", "Kubernetes", "CI/CD"],
+  "AI_ML_skills": ["Machine Learning", "Model Evaluation", "Embeddings", "Retrieval-Augmented Generation", "Neural Networks", "Deep Learning"],
+  "soft_skills": ["Problem Solving", "Communication", "Collaboration"],
+  "education_requirements": [
+    "A computer science, data science, software engineering, or mathematical foundation is typical",
+    "Practical demonstrations should show end-to-end model integration and systematic evaluation"
+  ],
+  "certifications": [
+    "Cloud provider machine learning or AI engineering certifications",
+    "Professional credentials in deep learning, data engineering, or software development"
+  ],
+  "typical_projects": [
+    "Intelligent document search and retrieval system",
+    "Production machine learning inference service with containerized deployment",
+    "Automated model evaluation and drift benchmarking harness",
+    "Retrieval-augmented knowledge assistant with strict evaluation criteria"
+  ],
+  "beginner_skills": ["Python", "Git", "APIs", "Programming fundamentals", "Testing"],
+  "intermediate_skills": ["Machine Learning", "Model Evaluation", "Docker", "SQL", "Pandas"],
+  "advanced_skills": ["Embeddings", "Retrieval-Augmented Generation", "Deep Learning", "Production deployment", "Model monitoring"],
+  "related_careers": ["Machine Learning Engineer", "Generative AI Engineer", "Data Scientist", "Software Engineer"],
+  "learning_path": {
+    "beginner": ["Python", "Git", "APIs", "Programming fundamentals", "Testing"],
+    "intermediate": ["Machine Learning", "Model Evaluation", "Docker", "SQL", "Pandas"],
+    "advanced": ["Embeddings", "Retrieval-Augmented Generation", "Deep Learning", "Production deployment", "Model monitoring"]
+  },
+  "industry_context": "AI Engineers combine modern software engineering discipline with applied artificial intelligence, focusing on reliability, reproducibility, and real-world system integration.",
+  "source_notes": ["Structured educational reference; not a job guarantee or exhaustive industry standard."]
+}

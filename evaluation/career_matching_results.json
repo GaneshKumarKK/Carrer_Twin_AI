@@ -1,0 +1,231 @@
+{
+  "dataset_size": 20,
+  "score_calculation_accuracy": 1,
+  "normalization_accuracy": 1,
+  "matched_skill_precision_accuracy": 1,
+  "missing_skill_correctness": 1,
+  "deterministic_behavior": 1,
+  "evaluated_with": "Existing eight CareerTwin career records and centralized taxonomy; no LLM is used for scoring.",
+  "rows": [
+    {
+      "id": "p01",
+      "target_career": "ai_engineer",
+      "score_ok": true,
+      "normalization_ok": true,
+      "matched_skills_ok": true,
+      "missing_skills_ok": true,
+      "deterministic": true,
+      "actual_score": 100,
+      "expected_score": 100
+    },
+    {
+      "id": "p02",
+      "target_career": "ml_engineer",
+      "score_ok": true,
+      "normalization_ok": true,
+      "matched_skills_ok": true,
+      "missing_skills_ok": true,
+      "deterministic": true,
+      "actual_score": 100,
+      "expected_score": 100
+    },
+    {
+      "id": "p03",
+      "target_career": "genai_engineer",
+      "score_ok": true,
+      "normalization_ok": true,
+      "matched_skills_ok": true,
+      "missing_skills_ok": true,
+      "deterministic": true,
+      "actual_score": 100,
+      "expected_score": 100
+    },
+    {
+      "id": "p04",
+      "target_career": "data_scientist",
+      "score_ok": true,
+      "normalization_ok": true,
+      "matched_skills_ok": true,
+      "missing_skills_ok": true,
+      "deterministic": true,
+      "actual_score": 100,
+      "expected_score": 100
+    },
+    {
+      "id": "p05",
+      "target_career": "data_engineer",
+      "score_ok": true,
+      "normalization_ok": true,
+      "matched_skills_ok": true,
+      "missing_skills_ok": true,
+      "deterministic": true,
+      "actual_score": 100,
+      "expected_score": 100
+    },
+    {
+      "id": "p06",
+      "target_career": "software_engineer",
+      "score_ok": true,
+      "normalization_ok": true,
+      "matched_skills_ok": true,
+      "missing_skills_ok": true,
+      "deterministic": true,
+      "actual_score": 100,
+      "expected_score": 100
+    },
+    {
+      "id": "p07",
+      "target_career": "cybersecurity_engineer",
+      "score_ok": true,
+      "normalization_ok": true,
+      "matched_skills_ok": true,
+      "missing_skills_ok": true,
+      "deterministic": true,
+      "actual_score": 100,
+      "expected_score": 100
+    },
+    {
+      "id": "p08",
+      "target_career": "cloud_engineer",
+      "score_ok": true,
+      "normalization_ok": true,
+      "matched_skills_ok": true,
+      "missing_skills_ok": true,
+      "deterministic": true,
+      "actual_score": 100,
+      "expected_score": 100
+    },
+    {
+      "id": "p09",
+      "target_career": "ai_engineer",
+      "score_ok": true,
+      "normalization_ok": true,
+      "matched_skills_ok": true,
+      "missing_skills_ok": true,
+      "deterministic": true,
+      "actual_score": 0,
+      "expected_score": 0
+    },
+    {
+      "id": "p10",
+      "target_career": "software_engineer",
+      "score_ok": true,
+      "normalization_ok": true,
+      "matched_skills_ok": true,
+      "missing_skills_ok": true,
+      "deterministic": true,
+      "actual_score": 0,
+      "expected_score": 0
+    },
+    {
+      "id": "p11",
+      "target_career": "ai_engineer",
+      "score_ok": true,
+      "normalization_ok": true,
+      "matched_skills_ok": true,
+      "missing_skills_ok": true,
+      "deterministic": true,
+      "actual_score": 22.2,
+      "expected_score": 22.2
+    },
+    {
+      "id": "p12",
+      "target_career": "software_engineer",
+      "score_ok": true,
+      "normalization_ok": true,
+      "matched_skills_ok": true,
+      "missing_skills_ok": true,
+      "deterministic": true,
+      "actual_score": 14.3,
+      "expected_score": 14.3
+    },
+    {
+      "id": "p13",
+      "target_career": "ai_engineer",
+      "score_ok": true,
+      "normalization_ok": true,
+      "matched_skills_ok": true,
+      "missing_skills_ok": true,
+      "deterministic": true,
+      "actual_score": 44.4,
+      "expected_score": 44.4
+    },
+    {
+      "id": "p14",
+      "target_career": "data_scientist",
+      "score_ok": true,
+      "normalization_ok": true,
+      "matched_skills_ok": true,
+      "missing_skills_ok": true,
+      "deterministic": true,
+      "actual_score": 42.9,
+      "expected_score": 42.9
+    },
+    {
+      "id": "p15",
+      "target_career": "data_engineer",
+      "score_ok": true,
+      "normalization_ok": true,
+      "matched_skills_ok": true,
+      "missing_skills_ok": true,
+      "deterministic": true,
+      "actual_score": 57.1,
+      "expected_score": 57.1
+    },
+    {
+      "id": "p16",
+      "target_career": "cloud_engineer",
+      "score_ok": true,
+      "normalization_ok": true,
+      "matched_skills_ok": true,
+      "missing_skills_ok": true,
+      "deterministic": true,
+      "actual_score": 42.9,
+      "expected_score": 42.9
+    },
+    {
+      "id": "p17",
+      "target_career": "cybersecurity_engineer",
+      "score_ok": true,
+      "normalization_ok": true,
+      "matched_skills_ok": true,
+      "missing_skills_ok": true,
+      "deterministic": true,
+      "actual_score": 42.9,
+      "expected_score": 42.9
+    },
+    {
+      "id": "p18",
+      "target_career": "genai_engineer",
+      "score_ok": true,
+      "normalization_ok": true,
+      "matched_skills_ok": true,
+      "missing_skills_ok": true,
+      "deterministic": true,
+      "actual_score": 50,
+      "expected_score": 50
+    },
+    {
+      "id": "p19",
+      "target_career": "ml_engineer",
+      "score_ok": true,
+      "normalization_ok": true,
+      "matched_skills_ok": true,
+      "missing_skills_ok": true,
+      "deterministic": true,
+      "actual_score": 25,
+      "expected_score": 25
+    },
+    {
+      "id": "p20",
+      "target_career": "software_engineer",
+      "score_ok": true,
+      "normalization_ok": true,
+      "matched_skills_ok": true,
+      "missing_skills_ok": true,
+      "deterministic": true,
+      "actual_score": 14.3,
+      "expected_score": 14.3
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+import { readFile, writeFile } from "node:fs/promises";
+import { getCareerMatch, matchCareers, normalizeStudentSkills } from "../server/careerMatching";
+
+type Profile = { id: string; skills: string[]; target_career: string; expected_normalized_skills: string[]; expected_matched_skills: string[]; expected_missing_skills: string[]; expected_score: number };
+const profiles = JSON.parse(await readFile(new URL("../evaluation/career_matching_profiles.json", import.meta.url), "utf8")) as Profile[];
+let scoreCorrect = 0;
+let normalizationCorrect = 0;
+let matchedPrecisionCorrect = 0;
+let missingCorrect = 0;
+let deterministic = 0;
+const rows = profiles.map(profile => {
+  const first = getCareerMatch(profile.target_career, profile.skills)!;
+  const second = getCareerMatch(profile.target_career, profile.skills)!;
+  const normalized = normalizeStudentSkills(profile.skills);
+  const scoreOk = first.match_percentage === profile.expected_score;
+  const normalizedOk = JSON.stringify([...new Set(normalized)].sort()) === JSON.stringify([...new Set(profile.expected_normalized_skills)].sort());
+  const matchedOk = JSON.stringify(first.matched_skills) === JSON.stringify(profile.expected_matched_skills);
+  const missingOk = JSON.stringify(first.missing_skills) === JSON.stringify(profile.expected_missing_skills);
+  const deterministicOk = JSON.stringify(first) === JSON.stringify(second);
+  if (scoreOk) scoreCorrect += 1;
+  if (normalizedOk) normalizationCorrect += 1;
+  if (matchedOk) matchedPrecisionCorrect += 1;
+  if (missingOk) missingCorrect += 1;
+  if (deterministicOk) deterministic += 1;
+  return { id: profile.id, target_career: profile.target_career, score_ok: scoreOk, normalization_ok: normalizedOk, matched_skills_ok: matchedOk, missing_skills_ok: missingOk, deterministic: deterministicOk, actual_score: first.match_percentage, expected_score: profile.expected_score };
+});
+const total = profiles.length;
+const output = { dataset_size: total, score_calculation_accuracy: scoreCorrect / total, normalization_accuracy: normalizationCorrect / total, matched_skill_precision_accuracy: matchedPrecisionCorrect / total, missing_skill_correctness: missingCorrect / total, deterministic_behavior: deterministic / total, evaluated_with: "Existing eight CareerTwin career records and centralized taxonomy; no LLM is used for scoring.", rows };
+await writeFile(new URL("../evaluation/career_matching_results.json", import.meta.url), JSON.stringify(output, null, 2));
+console.log(JSON.stringify(output, null, 2));

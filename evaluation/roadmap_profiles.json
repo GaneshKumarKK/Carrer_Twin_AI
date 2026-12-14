@@ -1,0 +1,170 @@
+[
+  {
+    "id": "rm01",
+    "target_career": "ai_engineer",
+    "skills": ["Python", "Machine Learning", "Model Evaluation", "APIs", "Git", "Docker", "Testing", "Embeddings", "Retrieval-Augmented Generation"],
+    "expected_missing_skills": [],
+    "expected_item_count": 0
+  },
+  {
+    "id": "rm02",
+    "target_career": "ai_engineer",
+    "skills": ["Python", "Git", "APIs", "Testing"],
+    "expected_missing_skills": ["Machine Learning", "Model Evaluation", "Docker", "Embeddings", "Retrieval-Augmented Generation"],
+    "expected_item_count": 5
+  },
+  {
+    "id": "rm03",
+    "target_career": "ai_engineer",
+    "skills": ["Python"],
+    "expected_missing_skills": ["Machine Learning", "Model Evaluation", "APIs", "Git", "Docker", "Testing", "Embeddings", "Retrieval-Augmented Generation"],
+    "expected_item_count": 8
+  },
+  {
+    "id": "rm04",
+    "target_career": "ml_engineer",
+    "skills": ["Python", "Machine Learning", "Supervised Learning", "Model Evaluation", "SQL", "Docker", "CI/CD", "Deep Learning"],
+    "expected_missing_skills": [],
+    "expected_item_count": 0
+  },
+  {
+    "id": "rm05",
+    "target_career": "ml_engineer",
+    "skills": ["Python", "SQL", "Git"],
+    "expected_missing_skills": ["Machine Learning", "Supervised Learning", "Model Evaluation", "Docker", "CI/CD", "Deep Learning"],
+    "expected_item_count": 6
+  },
+  {
+    "id": "rm06",
+    "target_career": "ml_engineer",
+    "skills": ["Python"],
+    "expected_missing_skills": ["Machine Learning", "Supervised Learning", "Model Evaluation", "SQL", "Docker", "CI/CD", "Deep Learning"],
+    "expected_item_count": 7
+  },
+  {
+    "id": "rm07",
+    "target_career": "genai_engineer",
+    "skills": ["Python", "Transformers", "Large Language Models", "Embeddings", "Retrieval-Augmented Generation", "APIs", "LLM Evaluation", "Docker"],
+    "expected_missing_skills": [],
+    "expected_item_count": 0
+  },
+  {
+    "id": "rm08",
+    "target_career": "genai_engineer",
+    "skills": ["Python", "APIs"],
+    "expected_missing_skills": ["Transformers", "Large Language Models", "Embeddings", "Retrieval-Augmented Generation", "LLM Evaluation", "Docker"],
+    "expected_item_count": 6
+  },
+  {
+    "id": "rm09",
+    "target_career": "genai_engineer",
+    "skills": ["Python", "Transformers", "Embeddings"],
+    "expected_missing_skills": ["Large Language Models", "Retrieval-Augmented Generation", "APIs", "LLM Evaluation", "Docker"],
+    "expected_item_count": 5
+  },
+  {
+    "id": "rm10",
+    "target_career": "data_scientist",
+    "skills": ["Python", "Statistics", "SQL", "Data Visualization", "Machine Learning", "Model Evaluation", "Experimentation"],
+    "expected_missing_skills": [],
+    "expected_item_count": 0
+  },
+  {
+    "id": "rm11",
+    "target_career": "data_scientist",
+    "skills": ["Python", "SQL", "Statistics"],
+    "expected_missing_skills": ["Data Visualization", "Machine Learning", "Model Evaluation", "Experimentation"],
+    "expected_item_count": 4
+  },
+  {
+    "id": "rm12",
+    "target_career": "data_scientist",
+    "skills": ["Python", "Data Visualization"],
+    "expected_missing_skills": ["Statistics", "SQL", "Machine Learning", "Model Evaluation", "Experimentation"],
+    "expected_item_count": 5
+  },
+  {
+    "id": "rm13",
+    "target_career": "data_engineer",
+    "skills": ["SQL", "Python", "ETL", "Data Warehousing", "PostgreSQL", "Docker", "Cloud platforms"],
+    "expected_missing_skills": [],
+    "expected_item_count": 0
+  },
+  {
+    "id": "rm14",
+    "target_career": "data_engineer",
+    "skills": ["SQL", "Python"],
+    "expected_missing_skills": ["ETL", "Data Warehousing", "PostgreSQL", "Docker", "Cloud platforms"],
+    "expected_item_count": 5
+  },
+  {
+    "id": "rm15",
+    "target_career": "data_engineer",
+    "skills": ["SQL", "PostgreSQL", "Docker"],
+    "expected_missing_skills": ["Python", "ETL", "Data Warehousing", "Cloud platforms"],
+    "expected_item_count": 4
+  },
+  {
+    "id": "rm16",
+    "target_career": "software_engineer",
+    "skills": ["Programming fundamentals", "Data structures and algorithms", "Git", "Testing", "APIs", "SQL", "Docker"],
+    "expected_missing_skills": [],
+    "expected_item_count": 0
+  },
+  {
+    "id": "rm17",
+    "target_career": "software_engineer",
+    "skills": ["Programming fundamentals", "Git", "Testing"],
+    "expected_missing_skills": ["Data structures and algorithms", "APIs", "SQL", "Docker"],
+    "expected_item_count": 4
+  },
+  {
+    "id": "rm18",
+    "target_career": "software_engineer",
+    "skills": ["Programming fundamentals", "APIs"],
+    "expected_missing_skills": ["Data structures and algorithms", "Git", "Testing", "SQL", "Docker"],
+    "expected_item_count": 5
+  },
+  {
+    "id": "rm19",
+    "target_career": "cybersecurity_engineer",
+    "skills": ["Network Security", "Threat Modeling", "Identity and Access Management", "Linux", "Python", "Cloud platforms", "Testing"],
+    "expected_missing_skills": [],
+    "expected_item_count": 0
+  },
+  {
+    "id": "rm20",
+    "target_career": "cybersecurity_engineer",
+    "skills": ["Linux", "Python", "Testing"],
+    "expected_missing_skills": ["Network Security", "Threat Modeling", "Identity and Access Management", "Cloud platforms"],
+    "expected_item_count": 4
+  },
+  {
+    "id": "rm21",
+    "target_career": "cybersecurity_engineer",
+    "skills": ["Linux"],
+    "expected_missing_skills": ["Network Security", "Threat Modeling", "Identity and Access Management", "Python", "Cloud platforms", "Testing"],
+    "expected_item_count": 6
+  },
+  {
+    "id": "rm22",
+    "target_career": "cloud_engineer",
+    "skills": ["Cloud platforms", "Linux", "Docker", "Kubernetes", "Terraform", "CI/CD", "Network Security"],
+    "expected_missing_skills": [],
+    "expected_item_count": 0
+  },
+  {
+    "id": "rm23",
+    "target_career": "cloud_engineer",
+    "skills": ["Linux", "Docker"],
+    "expected_missing_skills": ["Cloud platforms", "Kubernetes", "Terraform", "CI/CD", "Network Security"],
+    "expected_item_count": 5
+  },
+  {
+    "id": "rm24",
+    "target_career": "cloud_engineer",
+    "skills": ["Docker", "Kubernetes"],
+    "expected_missing_skills": ["Cloud platforms", "Linux", "Terraform", "CI/CD", "Network Security"],
+    "expected_item_count": 5
+  }
+]

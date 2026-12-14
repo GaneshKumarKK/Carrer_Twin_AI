@@ -1,0 +1,269 @@
+{
+  "skills": [
+    {
+      "canonical_name": "Python",
+      "aliases": ["python", "python programming", "python3", "py"],
+      "category": "programming_language"
+    },
+    {
+      "canonical_name": "SQL",
+      "aliases": ["sql", "structured query language", "relational database"],
+      "category": "programming_language"
+    },
+    {
+      "canonical_name": "JavaScript",
+      "aliases": ["javascript", "js", "ecmascript"],
+      "category": "programming_language"
+    },
+    {
+      "canonical_name": "TypeScript",
+      "aliases": ["typescript", "ts"],
+      "category": "programming_language"
+    },
+    {
+      "canonical_name": "Java",
+      "aliases": ["java", "core java"],
+      "category": "programming_language"
+    },
+    {
+      "canonical_name": "C++",
+      "aliases": ["c++", "cpp"],
+      "category": "programming_language"
+    },
+    {
+      "canonical_name": "Go",
+      "aliases": ["go", "golang"],
+      "category": "programming_language"
+    },
+    {
+      "canonical_name": "Programming fundamentals",
+      "aliases": ["programming fundamentals", "coding fundamentals", "computer science fundamentals"],
+      "category": "programming_language"
+    },
+    {
+      "canonical_name": "Data structures and algorithms",
+      "aliases": ["data structures and algorithms", "dsa", "algorithms", "data structures"],
+      "category": "programming_language"
+    },
+    {
+      "canonical_name": "Machine Learning",
+      "aliases": ["machine learning", "ml"],
+      "category": "ai_ml"
+    },
+    {
+      "canonical_name": "Supervised Learning",
+      "aliases": ["supervised learning"],
+      "category": "ai_ml"
+    },
+    {
+      "canonical_name": "Model Evaluation",
+      "aliases": ["model evaluation", "model validation", "ml evaluation"],
+      "category": "ai_ml"
+    },
+    {
+      "canonical_name": "Feature Engineering",
+      "aliases": ["feature engineering"],
+      "category": "ai_ml"
+    },
+    {
+      "canonical_name": "scikit-learn",
+      "aliases": ["scikit-learn", "sklearn"],
+      "category": "ai_ml"
+    },
+    {
+      "canonical_name": "Deep Learning",
+      "aliases": ["deep learning", "dl"],
+      "category": "deep_learning"
+    },
+    {
+      "canonical_name": "PyTorch",
+      "aliases": ["pytorch"],
+      "category": "deep_learning"
+    },
+    {
+      "canonical_name": "TensorFlow",
+      "aliases": ["tensorflow", "tf"],
+      "category": "deep_learning"
+    },
+    {
+      "canonical_name": "Transformers",
+      "aliases": ["transformers", "transformer models", "hugging face"],
+      "category": "genai"
+    },
+    {
+      "canonical_name": "Large Language Models",
+      "aliases": ["large language models", "llm", "llms"],
+      "category": "genai"
+    },
+    {
+      "canonical_name": "Embeddings",
+      "aliases": ["embeddings", "vector embeddings", "text embeddings"],
+      "category": "genai"
+    },
+    {
+      "canonical_name": "Retrieval-Augmented Generation",
+      "aliases": ["retrieval-augmented generation", "rag", "retrieval augmented generation"],
+      "category": "genai"
+    },
+    {
+      "canonical_name": "LLM Evaluation",
+      "aliases": ["llm evaluation", "evals"],
+      "category": "genai"
+    },
+    {
+      "canonical_name": "Statistics",
+      "aliases": ["statistics", "statistical analysis", "stats"],
+      "category": "analytics"
+    },
+    {
+      "canonical_name": "Experimentation",
+      "aliases": ["experimentation", "a/b testing", "ab testing"],
+      "category": "analytics"
+    },
+    {
+      "canonical_name": "Data Visualization",
+      "aliases": ["data visualization", "data viz", "dashboarding"],
+      "category": "analytics"
+    },
+    {
+      "canonical_name": "Pandas",
+      "aliases": ["pandas"],
+      "category": "analytics"
+    },
+    {
+      "canonical_name": "NumPy",
+      "aliases": ["numpy"],
+      "category": "analytics"
+    },
+    {
+      "canonical_name": "PostgreSQL",
+      "aliases": ["postgresql", "postgres"],
+      "category": "database"
+    },
+    {
+      "canonical_name": "MySQL",
+      "aliases": ["mysql"],
+      "category": "database"
+    },
+    {
+      "canonical_name": "MongoDB",
+      "aliases": ["mongodb", "mongo"],
+      "category": "database"
+    },
+    {
+      "canonical_name": "Redis",
+      "aliases": ["redis"],
+      "category": "database"
+    },
+    {
+      "canonical_name": "Data Warehousing",
+      "aliases": ["data warehousing", "data warehouse", "dwh"],
+      "category": "database"
+    },
+    {
+      "canonical_name": "ETL",
+      "aliases": ["etl", "extract transform load", "data pipelines"],
+      "category": "database"
+    },
+    {
+      "canonical_name": "Cloud platforms",
+      "aliases": ["cloud platforms", "cloud computing", "cloud"],
+      "category": "cloud"
+    },
+    {
+      "canonical_name": "AWS",
+      "aliases": ["aws", "amazon web services"],
+      "category": "cloud"
+    },
+    {
+      "canonical_name": "Microsoft Azure",
+      "aliases": ["microsoft azure", "azure"],
+      "category": "cloud"
+    },
+    {
+      "canonical_name": "Google Cloud",
+      "aliases": ["google cloud", "gcp", "google cloud platform"],
+      "category": "cloud"
+    },
+    {
+      "canonical_name": "Docker",
+      "aliases": ["docker", "docker containers", "containerization"],
+      "category": "devops"
+    },
+    {
+      "canonical_name": "Kubernetes",
+      "aliases": ["kubernetes", "k8s"],
+      "category": "devops"
+    },
+    {
+      "canonical_name": "Git",
+      "aliases": ["git", "version control"],
+      "category": "devops"
+    },
+    {
+      "canonical_name": "CI/CD",
+      "aliases": ["ci/cd", "continuous integration", "cicd"],
+      "category": "devops"
+    },
+    {
+      "canonical_name": "Linux",
+      "aliases": ["linux", "unix", "linux administration"],
+      "category": "devops"
+    },
+    {
+      "canonical_name": "Terraform",
+      "aliases": ["terraform", "iac", "infrastructure as code"],
+      "category": "devops"
+    },
+    {
+      "canonical_name": "Network Security",
+      "aliases": ["network security", "networking security"],
+      "category": "cybersecurity"
+    },
+    {
+      "canonical_name": "Identity and Access Management",
+      "aliases": ["identity and access management", "iam"],
+      "category": "cybersecurity"
+    },
+    {
+      "canonical_name": "Threat Modeling",
+      "aliases": ["threat modeling", "threat analysis"],
+      "category": "cybersecurity"
+    },
+    {
+      "canonical_name": "APIs",
+      "aliases": ["apis", "api", "rest api", "restful apis"],
+      "category": "framework"
+    },
+    {
+      "canonical_name": "FastAPI",
+      "aliases": ["fastapi"],
+      "category": "framework"
+    },
+    {
+      "canonical_name": "Django",
+      "aliases": ["django"],
+      "category": "framework"
+    },
+    {
+      "canonical_name": "React",
+      "aliases": ["react", "react.js", "reactjs"],
+      "category": "framework"
+    },
+    {
+      "canonical_name": "Spring Boot",
+      "aliases": ["spring boot", "spring"],
+      "category": "framework"
+    },
+    {
+      "canonical_name": "Testing",
+      "aliases": ["testing", "unit testing", "software testing"],
+      "category": "framework"
+    },
+    {
+      "canonical_name": "Problem Solving",
+      "aliases": ["problem solving", "analytical thinking"],
+      "category": "soft_skill"
+    }
+  ]
+}

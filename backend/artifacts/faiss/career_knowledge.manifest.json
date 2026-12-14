@@ -1,0 +1,10 @@
+{
+  "index_type": "IndexFlatIP",
+  "similarity": "inner_product",
+  "embedding_model": "sentence-transformers/all-MiniLM-L6-v2",
+  "dimension": 384,
+  "total_vectors": 144,
+  "total_chunks": 144,
+  "chunk_size": 900,
+  "chunk_overlap": 120
+}

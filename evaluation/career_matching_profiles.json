@@ -1,0 +1,597 @@
+[
+  {
+    "id": "p01",
+    "skills": [
+      "Python",
+      "Machine Learning",
+      "Model Evaluation",
+      "APIs",
+      "Git",
+      "Docker",
+      "Testing",
+      "Embeddings",
+      "Retrieval-Augmented Generation"
+    ],
+    "target_career": "ai_engineer",
+    "expected_normalized_skills": [
+      "APIs",
+      "Docker",
+      "Embeddings",
+      "Git",
+      "Machine Learning",
+      "Model Evaluation",
+      "Python",
+      "Retrieval-Augmented Generation",
+      "Testing"
+    ],
+    "expected_matched_skills": [
+      "Python",
+      "Machine Learning",
+      "Model Evaluation",
+      "APIs",
+      "Git",
+      "Docker",
+      "Testing",
+      "Embeddings",
+      "Retrieval-Augmented Generation"
+    ],
+    "expected_missing_skills": [],
+    "expected_score": 100.0
+  },
+  {
+    "id": "p02",
+    "skills": [
+      "Python",
+      "Machine Learning",
+      "Supervised Learning",
+      "Model Evaluation",
+      "SQL",
+      "Docker",
+      "CI/CD",
+      "Deep Learning"
+    ],
+    "target_career": "ml_engineer",
+    "expected_normalized_skills": [
+      "CI/CD",
+      "Deep Learning",
+      "Docker",
+      "Machine Learning",
+      "Model Evaluation",
+      "Python",
+      "SQL",
+      "Supervised Learning"
+    ],
+    "expected_matched_skills": [
+      "Python",
+      "Machine Learning",
+      "Supervised Learning",
+      "Model Evaluation",
+      "SQL",
+      "Docker",
+      "CI/CD",
+      "Deep Learning"
+    ],
+    "expected_missing_skills": [],
+    "expected_score": 100.0
+  },
+  {
+    "id": "p03",
+    "skills": [
+      "Python",
+      "Transformers",
+      "Large Language Models",
+      "Embeddings",
+      "Retrieval-Augmented Generation",
+      "APIs",
+      "LLM Evaluation",
+      "Docker"
+    ],
+    "target_career": "genai_engineer",
+    "expected_normalized_skills": [
+      "APIs",
+      "Docker",
+      "Embeddings",
+      "LLM Evaluation",
+      "Large Language Models",
+      "Python",
+      "Retrieval-Augmented Generation",
+      "Transformers"
+    ],
+    "expected_matched_skills": [
+      "Python",
+      "Transformers",
+      "Large Language Models",
+      "Embeddings",
+      "Retrieval-Augmented Generation",
+      "APIs",
+      "LLM Evaluation",
+      "Docker"
+    ],
+    "expected_missing_skills": [],
+    "expected_score": 100.0
+  },
+  {
+    "id": "p04",
+    "skills": [
+      "Python",
+      "Statistics",
+      "SQL",
+      "Data Visualization",
+      "Machine Learning",
+      "Model Evaluation",
+      "Experimentation"
+    ],
+    "target_career": "data_scientist",
+    "expected_normalized_skills": [
+      "Data Visualization",
+      "Experimentation",
+      "Machine Learning",
+      "Model Evaluation",
+      "Python",
+      "SQL",
+      "Statistics"
+    ],
+    "expected_matched_skills": [
+      "Python",
+      "Statistics",
+      "SQL",
+      "Data Visualization",
+      "Machine Learning",
+      "Model Evaluation",
+      "Experimentation"
+    ],
+    "expected_missing_skills": [],
+    "expected_score": 100.0
+  },
+  {
+    "id": "p05",
+    "skills": [
+      "SQL",
+      "Python",
+      "ETL",
+      "Data Warehousing",
+      "PostgreSQL",
+      "Docker",
+      "Cloud platforms"
+    ],
+    "target_career": "data_engineer",
+    "expected_normalized_skills": [
+      "Cloud platforms",
+      "Data Warehousing",
+      "Docker",
+      "ETL",
+      "PostgreSQL",
+      "Python",
+      "SQL"
+    ],
+    "expected_matched_skills": [
+      "SQL",
+      "Python",
+      "ETL",
+      "Data Warehousing",
+      "PostgreSQL",
+      "Docker",
+      "Cloud platforms"
+    ],
+    "expected_missing_skills": [],
+    "expected_score": 100.0
+  },
+  {
+    "id": "p06",
+    "skills": [
+      "Programming fundamentals",
+      "Data structures and algorithms",
+      "Git",
+      "Testing",
+      "APIs",
+      "SQL",
+      "Docker"
+    ],
+    "target_career": "software_engineer",
+    "expected_normalized_skills": [
+      "APIs",
+      "Data structures and algorithms",
+      "Docker",
+      "Git",
+      "Programming fundamentals",
+      "SQL",
+      "Testing"
+    ],
+    "expected_matched_skills": [
+      "Programming fundamentals",
+      "Data structures and algorithms",
+      "Git",
+      "Testing",
+      "APIs",
+      "SQL",
+      "Docker"
+    ],
+    "expected_missing_skills": [],
+    "expected_score": 100.0
+  },
+  {
+    "id": "p07",
+    "skills": [
+      "Network Security",
+      "Threat Modeling",
+      "Identity and Access Management",
+      "Linux",
+      "Python",
+      "Cloud platforms",
+      "Testing"
+    ],
+    "target_career": "cybersecurity_engineer",
+    "expected_normalized_skills": [
+      "Cloud platforms",
+      "Identity and Access Management",
+      "Linux",
+      "Network Security",
+      "Python",
+      "Testing",
+      "Threat Modeling"
+    ],
+    "expected_matched_skills": [
+      "Network Security",
+      "Threat Modeling",
+      "Identity and Access Management",
+      "Linux",
+      "Python",
+      "Cloud platforms",
+      "Testing"
+    ],
+    "expected_missing_skills": [],
+    "expected_score": 100.0
+  },
+  {
+    "id": "p08",
+    "skills": [
+      "Cloud platforms",
+      "Linux",
+      "Docker",
+      "Kubernetes",
+      "Terraform",
+      "CI/CD",
+      "Network Security"
+    ],
+    "target_career": "cloud_engineer",
+    "expected_normalized_skills": [
+      "CI/CD",
+      "Cloud platforms",
+      "Docker",
+      "Kubernetes",
+      "Linux",
+      "Network Security",
+      "Terraform"
+    ],
+    "expected_matched_skills": [
+      "Cloud platforms",
+      "Linux",
+      "Docker",
+      "Kubernetes",
+      "Terraform",
+      "CI/CD",
+      "Network Security"
+    ],
+    "expected_missing_skills": [],
+    "expected_score": 100.0
+  },
+  {
+    "id": "p09",
+    "skills": [],
+    "target_career": "ai_engineer",
+    "expected_normalized_skills": [],
+    "expected_matched_skills": [],
+    "expected_missing_skills": [
+      "Python",
+      "Machine Learning",
+      "Model Evaluation",
+      "APIs",
+      "Git",
+      "Docker",
+      "Testing",
+      "Embeddings",
+      "Retrieval-Augmented Generation"
+    ],
+    "expected_score": 0.0
+  },
+  {
+    "id": "p10",
+    "skills": [],
+    "target_career": "software_engineer",
+    "expected_normalized_skills": [],
+    "expected_matched_skills": [],
+    "expected_missing_skills": [
+      "Programming fundamentals",
+      "Data structures and algorithms",
+      "Git",
+      "Testing",
+      "APIs",
+      "SQL",
+      "Docker"
+    ],
+    "expected_score": 0.0
+  },
+  {
+    "id": "p11",
+    "skills": [
+      "python",
+      "Python programming",
+      "python",
+      "Git"
+    ],
+    "target_career": "ai_engineer",
+    "expected_normalized_skills": [
+      "Git",
+      "Python"
+    ],
+    "expected_matched_skills": [
+      "Python",
+      "Git"
+    ],
+    "expected_missing_skills": [
+      "Machine Learning",
+      "Model Evaluation",
+      "APIs",
+      "Docker",
+      "Testing",
+      "Embeddings",
+      "Retrieval-Augmented Generation"
+    ],
+    "expected_score": 22.2
+  },
+  {
+    "id": "p12",
+    "skills": [
+      "js",
+      "typescript",
+      "react.js",
+      "Git"
+    ],
+    "target_career": "software_engineer",
+    "expected_normalized_skills": [
+      "Git",
+      "JavaScript",
+      "React",
+      "TypeScript"
+    ],
+    "expected_matched_skills": [
+      "Git"
+    ],
+    "expected_missing_skills": [
+      "Programming fundamentals",
+      "Data structures and algorithms",
+      "Testing",
+      "APIs",
+      "SQL",
+      "Docker"
+    ],
+    "expected_score": 14.3
+  },
+  {
+    "id": "p13",
+    "skills": [
+      "Python",
+      "Machine Learning",
+      "Model Evaluation",
+      "Git"
+    ],
+    "target_career": "ai_engineer",
+    "expected_normalized_skills": [
+      "Git",
+      "Machine Learning",
+      "Model Evaluation",
+      "Python"
+    ],
+    "expected_matched_skills": [
+      "Python",
+      "Machine Learning",
+      "Model Evaluation",
+      "Git"
+    ],
+    "expected_missing_skills": [
+      "APIs",
+      "Docker",
+      "Testing",
+      "Embeddings",
+      "Retrieval-Augmented Generation"
+    ],
+    "expected_score": 44.4
+  },
+  {
+    "id": "p14",
+    "skills": [
+      "SQL",
+      "Statistics",
+      "Pandas",
+      "Data Visualization"
+    ],
+    "target_career": "data_scientist",
+    "expected_normalized_skills": [
+      "Data Visualization",
+      "Pandas",
+      "SQL",
+      "Statistics"
+    ],
+    "expected_matched_skills": [
+      "Statistics",
+      "SQL",
+      "Data Visualization"
+    ],
+    "expected_missing_skills": [
+      "Python",
+      "Machine Learning",
+      "Model Evaluation",
+      "Experimentation"
+    ],
+    "expected_score": 42.9
+  },
+  {
+    "id": "p15",
+    "skills": [
+      "Python",
+      "SQL",
+      "ETL",
+      "Data Warehousing"
+    ],
+    "target_career": "data_engineer",
+    "expected_normalized_skills": [
+      "Data Warehousing",
+      "ETL",
+      "Python",
+      "SQL"
+    ],
+    "expected_matched_skills": [
+      "SQL",
+      "Python",
+      "ETL",
+      "Data Warehousing"
+    ],
+    "expected_missing_skills": [
+      "PostgreSQL",
+      "Docker",
+      "Cloud platforms"
+    ],
+    "expected_score": 57.1
+  },
+  {
+    "id": "p16",
+    "skills": [
+      "AWS",
+      "Docker",
+      "Kubernetes",
+      "Terraform"
+    ],
+    "target_career": "cloud_engineer",
+    "expected_normalized_skills": [
+      "AWS",
+      "Docker",
+      "Kubernetes",
+      "Terraform"
+    ],
+    "expected_matched_skills": [
+      "Docker",
+      "Kubernetes",
+      "Terraform"
+    ],
+    "expected_missing_skills": [
+      "Cloud platforms",
+      "Linux",
+      "CI/CD",
+      "Network Security"
+    ],
+    "expected_score": 42.9
+  },
+  {
+    "id": "p17",
+    "skills": [
+      "Threat Modeling",
+      "Network Security",
+      "IAM"
+    ],
+    "target_career": "cybersecurity_engineer",
+    "expected_normalized_skills": [
+      "Identity and Access Management",
+      "Network Security",
+      "Threat Modeling"
+    ],
+    "expected_matched_skills": [
+      "Network Security",
+      "Threat Modeling",
+      "Identity and Access Management"
+    ],
+    "expected_missing_skills": [
+      "Linux",
+      "Python",
+      "Cloud platforms",
+      "Testing"
+    ],
+    "expected_score": 42.9
+  },
+  {
+    "id": "p18",
+    "skills": [
+      "Transformers",
+      "LLM",
+      "Embeddings",
+      "RAG"
+    ],
+    "target_career": "genai_engineer",
+    "expected_normalized_skills": [
+      "Embeddings",
+      "Large Language Models",
+      "Retrieval-Augmented Generation",
+      "Transformers"
+    ],
+    "expected_matched_skills": [
+      "Transformers",
+      "Large Language Models",
+      "Embeddings",
+      "Retrieval-Augmented Generation"
+    ],
+    "expected_missing_skills": [
+      "Python",
+      "APIs",
+      "LLM Evaluation",
+      "Docker"
+    ],
+    "expected_score": 50.0
+  },
+  {
+    "id": "p19",
+    "skills": [
+      "Python",
+      "Machine Learning",
+      "Python",
+      "ML",
+      "unknown skill"
+    ],
+    "target_career": "ml_engineer",
+    "expected_normalized_skills": [
+      "Machine Learning",
+      "Python"
+    ],
+    "expected_matched_skills": [
+      "Python",
+      "Machine Learning"
+    ],
+    "expected_missing_skills": [
+      "Supervised Learning",
+      "Model Evaluation",
+      "SQL",
+      "Docker",
+      "CI/CD",
+      "Deep Learning"
+    ],
+    "expected_score": 25.0
+  },
+  {
+    "id": "p20",
+    "skills": [
+      "C++",
+      "Java",
+      "Spring Boot",
+      "PostgreSQL",
+      "Docker"
+    ],
+    "target_career": "software_engineer",
+    "expected_normalized_skills": [
+      "C++",
+      "Docker",
+      "Java",
+      "PostgreSQL",
+      "Spring Boot"
+    ],
+    "expected_matched_skills": [
+      "Docker"
+    ],
+    "expected_missing_skills": [
+      "Programming fundamentals",
+      "Data structures and algorithms",
+      "Git",
+      "Testing",
+      "APIs",
+      "SQL"
+    ],
+    "expected_score": 14.3
+  }
+]

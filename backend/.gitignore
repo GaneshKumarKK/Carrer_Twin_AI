@@ -1,0 +1,5 @@
+.env
+.venv/
+storage/private_resumes/
+__pycache__/
+.pytest_cache/

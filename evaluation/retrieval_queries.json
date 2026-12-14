@@ -1,0 +1,81 @@
+[
+  {
+    "id": "q01",
+    "query": "What skills are required for building AI systems?",
+    "relevant_careers": [
+      "AI Engineer",
+      "Machine Learning Engineer"
+    ]
+  },
+  {
+    "id": "q02",
+    "query": "Which careers involve neural networks and PyTorch?",
+    "relevant_careers": [
+      "Machine Learning Engineer",
+      "AI Engineer"
+    ]
+  },
+  {
+    "id": "q03",
+    "query": "I want to work with large language models.",
+    "relevant_careers": [
+      "Generative AI Engineer",
+      "AI Engineer"
+    ]
+  },
+  {
+    "id": "q04",
+    "query": "What should I learn for data analysis and machine learning?",
+    "relevant_careers": [
+      "Data Scientist",
+      "Machine Learning Engineer"
+    ]
+  },
+  {
+    "id": "q05",
+    "query": "Which career involves cloud infrastructure?",
+    "relevant_careers": [
+      "Cloud Engineer"
+    ]
+  },
+  {
+    "id": "q06",
+    "query": "I want to develop secure systems.",
+    "relevant_careers": [
+      "Cybersecurity Engineer",
+      "Software Engineer"
+    ]
+  },
+  {
+    "id": "q07",
+    "query": "What should I learn to become a backend software developer?",
+    "relevant_careers": [
+      "Software Engineer"
+    ]
+  },
+  {
+    "id": "q08",
+    "query": "Which career uses SQL and statistics heavily?",
+    "relevant_careers": [
+      "Data Scientist",
+      "Data Engineer"
+    ]
+  },
+  {
+    "id": "q09",
+    "query": "What skills are useful for deploying machine learning models?",
+    "relevant_careers": [
+      "Machine Learning Engineer",
+      "Cloud Engineer",
+      "AI Engineer"
+    ]
+  },
+  {
+    "id": "q10",
+    "query": "I want to work with generative AI and RAG.",
+    "relevant_careers": [
+      "Generative AI Engineer",
+      "AI Engineer"
+    ]
+  }
+]
