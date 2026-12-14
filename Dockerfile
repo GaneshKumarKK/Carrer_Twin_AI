@@ -6,6 +6,8 @@ RUN apt-get update \
 
 WORKDIR /app
 
+ENV PIP_BREAK_SYSTEM_PACKAGES=1
+
 # Install Python dependencies first for better Docker layer caching (CPU-only PyTorch)
 COPY backend/requirements.txt backend/requirements.txt
 RUN python3 -m pip install --break-system-packages --no-cache-dir \
